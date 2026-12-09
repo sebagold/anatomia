@@ -1,0 +1,39 @@
+[58 General]
+
+Fig. 5-7
+
+Momento de una fuerza F, alrededor del punto O de un cuerpo que viene dada por (Fxd) kg.
+
+manillas del reloj. El momento resultante es la suma algebraica de los momentos en torno a los ejes del cuerpo; siento éste cero, el cuerpo se encontrará en equilibrio en lo que a la rotación concierne. Un cuerpo está en equilibrio con respecto a la rotación cuando la suma de momentos que siguen la dirección de las agujas del reloj aplicadas a él sea igual a la suma de los momentos en dirección contraria.
+
+La resultante de dos fuerzas paralelas (figura 5-8) tiene las siguientes propiedades:
+
+1. Es igual a la suma o diferencia de las fuerzas dadas, de acuerdo a que estén o no en el mismo sentido: R=F, +F,.
+
+2. Es paralelo a las fuerzas dadas y actúa próxima a la más larga; se sitúa entre las fuerzas dadas si éstas actúan en sentido semejante e inciden por fuera de la fuerza más larga si tienen sentido contrario.
+
+3. La distancia perpendicular de la línea de la resultante a las fuerzas dadas es inversamente proporcional a las fuerzas que intervienen, de aquí que:
+
+Fi Fi
+
+Dos fuerzas iguales, de sentido opuesto, no pueden ser sustituidas por una simple resul-
+
+Ly
+
+Fig. 5-8
+
+La resultante R de dos fuerzas paralelas, F, y F,, iguala a la suma de F, y F, y FEXa=F,xb.
+
+Fig. 5-9
+
+Dos fuerzas iguales paralelas y opuestas, F, F, constituyen un acoplamiento que ejerce un momento F.,d, kg.
+
+tante; este sistema recibe el nombre de acoplos. Si d es la distancia perpendicular o brazo entre las líneas de las fuerzas, el momento del acoplo es (FXd) kg (fig. 5-9).
+
+Estos principios mecánicos básicos los podemos aplicar a la acción de los músculos. Un músculo está formado de un número de fibras contráctiles, dispuestas entre tejido conectivo simple o complejo que las cubre. Las fibras pueden estar más o menos paralelamente de una superficie a otra, de forma que la longitud de la porción contráctil de todo el músculo puede estar aproximadamente dependiente de la longitud de una simple fibra. Este tipo de músculo recibe el nombre de fibrado paralelo. En un músculo pinado las fibras forman ángulos a la dirección del tendón. Las fibras son o bien pinado paralelas o pinadas radialmente y actúan. en una disposición en forma de abanico. El ángulo entre la fibra y la dirección de movimiento del tendón se llama ángulo de pinación «a, éste varía de unos músculos a otros y ordinariamente se incrementa durante la contracción.
+
+Comenzaremos muestras consideraciones analizando las fuerzas ejercidas por un músculo monoarticular, fibrado paralelamente y equilibrado -en la articulación del muslo (figura 5-10). El equilibri. en la articulación entre dos segmentos del miembro requiere que la resultante R, de la fuerza muscular F, y el peso W, del segmento B, pase a través del centro de rotación (el hiponiquio H).de la articulación. La línea de acción de la resultante de las fuerzas ejercidas por las fibras paralelas individuales del músculo puede estar presentada por una linea recta que conecta los puntos de origen e inserción, de manera que la dirección de la fuerza muscu-
+
+- lar se determina fácilmente.
+
+La magnitud de F es una función del área de la sección fisiológica D, tomado en ángulo recto a las fibras en reposo; de aquí

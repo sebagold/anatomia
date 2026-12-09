@@ -613,3 +613,22 @@ mark.hit { background: color-mix(in srgb, #ffd54a 65%, transparent); color: inhe
   details.qa { break-inside: avoid; }
   details.qa .ans { display: block; }
 }
+
+/* ---------- figuras dentro del texto ---------- */
+.figstrip { display: flex; flex-wrap: wrap; gap: 8px; margin: .5em 0 .35em; }
+.figstrip button {
+  position: relative; height: 92px; min-width: 70px; max-width: 170px; padding: 0; overflow: hidden;
+  border: 1px solid var(--line); border-radius: 10px; background: #fff; cursor: zoom-in;
+  box-shadow: var(--shadow-sm); transition: transform .15s, box-shadow .15s, border-color .15s;
+}
+.figstrip button:hover { transform: translateY(-2px); box-shadow: var(--shadow); border-color: var(--u); }
+.figstrip img { height: 100%; width: auto; max-width: 170px; object-fit: contain; display: block; }
+.figstrip button span {
+  position: absolute; left: 4px; bottom: 4px; padding: 1px 6px; border-radius: 6px;
+  font: 700 10.5px var(--sans); background: rgba(20, 24, 28, .72); color: #fff;
+}
+.tbl .figstrip { margin: .35em 0 0; gap: 5px; }
+.tbl .figstrip button { height: 58px; min-width: 48px; max-width: 110px; }
+.tbl .figstrip img { max-width: 110px; }
+body.no-strips .figstrip { display: none; }
+@media print { .figstrip { display: none; } }

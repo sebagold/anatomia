@@ -1,0 +1,27 @@
+[78 General]
+
+Fig. 5-38. El miembro actúa. como un jabalcón vertical (A).
+
+El peso, W, tiene dos momentos +(Wxa), —Wxb) y wx
+
+—(WXxc) alrededor de las articulaciones. En B) el miembro
+actúa como un jabalcón
+correspond
+
+incli do y los nm W son lización de la articulación se hace posible sin un gasto mayor de energía muscular,
+
+Por lo que a la función estática del ensamblaje, cinturones-miembros afecta, existen dos situaciones posibles:
+
+1. Los miembros actúan como columnas verticales, de manera que el punto de soporte en el pie está verticalmente por detrás del de aplicación del peso en la articulación de hombro y cadera (fig. 5-38a).
+
+2. Los miembros actúan como una estructura inclinada, de forma que ambos puntos caen en línea recta con cierta inclinación de la vertical (fig. 5-38b).
+
+En ambos casos, las articulaciones intrínsecas de los miembros están en la misma distancia de la línea de trabajo de peso, W, de modo que esto tiene un momento mayor o menor alrededor de estas articulaciones, y su estabilización afecta a la acción de los propios músculos que deben ejercer momentos iguales pero opuestos. Ya hemos demostrado que la resultante de peso y fuerza muscular no coincide perfectamente con el eje longitudinal de los huesos, de tal forma que éstos están sujetos a una moderada curvatura.
+
+Cinturones, elementos estilopodiales
+y zeugopodiales de los miembros
+torácicos y pélvicos
+
+El mecanismo de suspensión del hombro ha sido previamente estudiado (pág. 74). La inspección de la topografía muscular alrededor de la escápula revela una cierta simetría de los músculos en torno a la apófisis espinosa; no es demasiado difícil detectar que estos músculos, especialmente en la parte lateral, ejercen un número de acoplos funcionales que tienden a contrarrestar las rotaciones del hombro producidas por las distintas manipulaciones del miembro torácico, Cuando el animal está de pie, el momento de la reacción normal, N, en la articulación del hombro tiende a girar el ángulo ventral (glenoideo) de la escápula craneodorsalmente alrededor del punto de rotación, H, en la facies serrata. Una acción combinada del pectoral profundo (P) y de la parte cervical del trapecio (T), posiblemente también con las fibras del latissimus dorsi (L), forman un acoplo que produce un momento contrarrestante (fig. 5-39). En el caso de una retracción del miembro superior y de la articulación del hombro por el músculo pectoral profundo y el latissimus dorsi, el ángulo ventral de la escápula discurre en dirección caudoventral; un acoplo de equilibrio puede ser estabilizado por la parte torácica de los músculos trapecio y omotransverso. La disposición simétrica de los músculos alrededor de la apófisis espinosa escapular sugiere un tránsito corriente o normal de la resultante de las fuerzas musculares y la apófisis. La parte plana del hombro está formada por un plano más o menos liso y una elevación, de modo que en su sección en ángulo recto a la apófisis la estructura puede ser comparada con una viga en forma de T, con sus alas verticales y horizontales de dimen-
+
+Fig. 5-39 La reacción normal, N, en el hombro tiene un momento, Nxa, alrededor del punto de ión de Ja lámina del mismo en h. Esto está contrarrestado por el «acoplo» muscular (cervical) del trapecio (7), de los pectorales profundos (P), eventualmente asisridos por las fibras del latissimus

@@ -1,0 +1,19 @@
+[CAPITULO 5]
+
+Biostática y biomecánica
+
+INTRODUCCION
+
+ALCANCE Y SUBDIVISIONES DE LA BIOMECANICA
+
+La biomecánica estudia las fuerzas y aceleraciones que actúan sobre los organismos vivos y cuyo análisis se hace posible por una serie de técnicas especializadas y complicadas (Contini y Drillis, 1966).
+
+Los animales se encuentran sujetos a las mismas leyes y normas físicas que la materia inanimada; de aquí que la subdivisión de la biomecánica sea análoga a la de la mecánica física; se distingue en dos subdisciplinas: biodinámica y biostática.
+
+La biodinámica se subdivide en biocinemática y biocinética. La biocinemática analiza los movimientos sin tener en cuenta las fuerzas que los producen; un ejemplo es el análisis cinematográfico de los movimientos de los miembros en el caballo durante el paseo. La biocinética estudia los cambios causados en el movimiento por un sistema desequilibrado de fuerzas y determina las fuerzas necesarias para producir cualquier cambio que se desee del movimiento; el análisis de las fuerzas en los miembros de un perro que Corre es un buen ejemplo. La biostática estudia-las fuerzas y su equilibrio que actúan sobre los animales y sus órganos en el estado de reposo o en movimiento a una velocidad uniforme y en línea recta. El estudio de las fuerzas que actúan sobre un caballo de pie es un ejemplo de la biostática.
+
+D. M. BADOUX
+
+Aunque la biomecánica es una herramienta útil para analizar los movimientos y estructuras de los animales, no lo es para explicar la gran variedad de adaptaciones en la construcción del cuerpo animal. El animal intenta sobrevivir y mantenerse por sí mismo en su hábitat natural; esto depende de un gran número de adaptaciones a los requerimientos de este hábitat, pero solamente unos pocos de ellos son de naturaleza puramente mecánica. Consideremos la relación de predatoriedad. Algunos predadores deben desarrollar una velocidad considerable con el fin de capturar sus presas; esta alta velocidad requiere unas definidas adaptaciones mecánicas en el aparato locomotor, El animal necesita órganos sensoriales bien desarrollados para tratar de localizar a sus presas; matarlas requiere unas garras y dentición adecuadas; por otra parte, hay unas exigencias especíales para los sistemas circulatorio, respiratorio, excretor y neurohormonal, todo lo cual debe acomodarse dentro de la estructura del animal, Por ello está claro que un factor que hay que tener en cuenta o que limita la interpretación mecánica de la estructura de un animal es que esté perfectamente equilibrado para las distintas adaptaciones morfológicas a sus requerimientos, entre los cuales los factores mecánicos tienen un papel subordinado; es decir, el animal tiene una estructura concordante que se aplica al ser vivo como un todo o bien a sus partes constituyentes.
+
+Independientemente de estas consideraciones de naturaleza biológica general, debe re-

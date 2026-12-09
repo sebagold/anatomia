@@ -1,0 +1,19 @@
+[86 General]
+
+el tipo rápido de locomoción que se presenta en casi todos los roedores, carnívoros y cerdos.
+
+El galope del caballo está caracterizado después de una fase de flotación porque los miembros contactan y se elevan del suelo con el siguiente orden: posterior izquierdo, posterior derecho y anterior izquierdo, anterior derecho (galope a mano derecha); prácticamente no existen movimientos del lomo. Este es un tipo rápido de locomoción que se observa en el caballo, búfalo, ganado vacuno, caprino, ovino y en el ciervo.
+
+Cinética
+
+Cuando el animal está en posición estática, la fuerza de impulso horizontal resultante es cero; si por cualquier causa se ejerce una fuerza dirigida cranealmente contra el margen craneal del acetábulo, el animal comienza a moverse. Los músculos apendiculares, intrínsecos y extrínsecos contribuyen al impulso hacia delante. La retracción y protracción están principalmente afectadas por los músculos extrínsecos que se insertan proximalmente al codo y rodilla, pero también por la acción de los músculos intrínsecos, los cuales, por un cambio del ángulo de varias articulaciones, contribuyen así a la capacidad doble de los miembros, como son la de apuntalamiento o sostén y palancas.
+
+Si los músculos retractores del miembro pélvico (grupo de la corva y glúteo superficial)
+
+ejercen una fuerza, F, ésta tiene un momentc + (FX) alrededor de la articulación de la ca: dera (fig. 5-50); esta fuerza puede ser sustituida por un acoplo, FF, con un momento + (F xa) que tiende a rotar el miembro en la dirección de las agujas del reloj y una fuerza F”, que presiona la cabeza del fémur contra el techo acetabular. El acoplo+(FXa) debe ser contrarrestado por un acoplo igual, SS” con un momento (SX4), donde 7 es la altu ra del acetábulo por encima del suelo y S la resistencia friccional al pie, S puede ser susti tuida por el acoplo, SS”, y una fuerza de pro: pulsión hacia delante, S”. Aparentemente, (F xa)=SXxh y S=SS"=—S'= Eo . El ter.
+
+cer acoplo que actúa sobre el mecanismo de WW”, en la que W es el peso portado por el miembro y WN en la reacción normal, La reacción neta, R., del suelo contra el pie es la resultante de W' y S. Por razones de equili brio, R. debe pasar a través del centro de rotación de la articulación de la cadera. En este caso «=V, donde « es la inclinación del eje mecánico del miembro hacia la vertical y la tangente de a« no puede exceder el coeficiente de fricción, f=tg de, Los hechos experi Ss mentales han demostrado que un animal que posea pulpejos puede ejercer un impulso mayor hacia delante que el que tenga cascos, siempre que el peso y el terreno sobre el que asienten sean del mismo tipo (Badoux, 1964b).
+
+Fig. 5-50. Acoplos que actúan sobre el miembro posterior en retracción total.
+
+Los retractores ejercen una fuerza, F, con un momento, FXa, alrededor de la articulación de la cadera que está contrarrestado por un acoplo, SS”, con un momento, Sx/t. El tercer acoplo es ejercido por el peso, Wxb. reacción neta, R», es la resultante de W” y S y pasa alrededor de la articulación.

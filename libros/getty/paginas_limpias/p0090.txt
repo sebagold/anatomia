@@ -1,0 +1,45 @@
+cho y otra tensil en el lado izquierdo del hueso; ambas se superponen debajo de la fuerza (1). La intensidad de la fuerza resulta del acoplo y varía con la magnitud de u.
+
+La combinación de fuerza (1) y (3) en XX está gráficamente señalada en la figura 5-13. Una información más detallada sobre los valores de fuerza y tensión en los tejidos del sistema locomotor se puede consultar en los trabajos de Evans (1957, 1961), Frost (1967) y Frankel y Burstein (1970).
+
+SISTEMA HUESO-MUSCULO-ARTICULACION
+
+La situación representada en la figura 5-12 es muy común, ya que existe una tensión permanente que varía en magnitud bajo los componentes del sistema locomotor, Podemos asegurar que se encuentra un gran número de adaptaciones a estas tensiones y el aparato locomotor está constituido de tal forma que las fuerzas de tensión están lo más cerca posible del eje central de los huesos, mientras que las fuerzas se distribuyen en un área lo más extensa posible.
+
+Explicamos este hecho por un análisis de un modelo del miembro pélvico. La figu-
+
+106.9 623,52
+
+172,2
+
+1039
+
+134,6 866
+
+Re
+
+Fig. 5-14. Columna sólida sometida a una carga central W.
+
+La fuerza máxima es 172,2 kg/cm y el momento máximo de curvatura 1,039 kg cm.
+
+Biostática y biomecánica 61 ra 5-14 nos muestra un modelo del miembro pélvico izquierdo (visto de lado), construido como una simple columna sin articulaciones, que soporta un peso W, de 100 kg. Supongamos que la columna sea sólida y que mide 4 cm de diámetro; entonces la superficie de su sección, a, es:
+
+xr*=3,14xX2?=12,56 cm”.
+
+El eje central de la porción más superior forma un ángulo de 30 grados con la vertical h,; por tanto la fuerza perpendicular N=100 cos30* =86,6 kg. La fuerza total en h, es
+
+N — 866 ,
+
+El cálculo de fuerza en una sección dada a través de un punto, A, y dado que se hace sobre dos componentes, la fuerza compresiva
+
+N ; $ normal, E la tensión superimpuesta debido al acoplo par de flexión, M:, de 86,6 x7,2 =623,52 kg/cm. La fuerza total en la sec-
+
+xy ción puede calcularse de + M , en la que
+
+37.81
+
+1044
+
+Fig. 5-15
+
+La adición de dos diámetros (músculos), t, y t,, disminuyc la fuerza (104,4 AA y el momento' de curvatura kg cm).

@@ -1,0 +1,33 @@
+[Capítulo 1 Algunos datos y conceptos básicos 15]
+
+cuerpo (diáfisis) del hueso largo probablemente depende en mayor medida de la arteria nutricia, mientras que las partes periféricas dependen de arterias metafisarias.
+
+Las anastomosis tienen eficiencia variable, pero la circulación colateral suele bastar para que un hueso sobreviva a la privación de parte de su suministro habitual de sangre cuando se fractura. Una técnica (clavo intramedular) empleada en la reparación de una fractura es quizá incluso más dañina para los vasos que la lesión original, y su éxito sirve para poner de relieve el valor de las anastomosis arteriales. Algunos autores han descrito un suministro adicional que entra a la corteza desde numerosas arterias periósticas pequeñas. La opinión general niega su presencia en los huesos jóvenes sanos.
+
+El drenaje principal de la médula ósea es realizado por grandes venas de paredes delgadas que acompañan a las arterias principales y emergen a través de los agujeros nutricios, epifisarios y metafisarios. Los capilares dentro del tejido cortical drenan en vénulas dentro del periostio. La circulación cortical normal es por tanto centrífuga (de dentro hacia fuera). No existen vasos linfáticos dentro del hueso, aunque las infecciones óseas pueden diseminarse a los linfáticos que drenan los tejidos vecinos.
+
+Una diferencia importante es exhibida por la circulación en los huesos jóvenes en crecimiento. En ellos, la circulación dentro de las epífisis forma compartimentos separados e independientes, ya que (con pocas excepciones) las arterias no penetran en el cartílago de crecimiento (cartílago epifisario).
+
+Los nervios acompañan a los vasos más grandes, y sus ramos se encuentran dentro de los conductos centrales de las osteonas. Algunas fibras (vasomotoras) pasan a los vasos; otras son sensitivas a los tejidos óseos (especialmente el periostio), y el destino de otras más no está claro. Ya no se cree que los nervios ejerzan una influencia trófica sobre el hueso.
+
+Aspectos biomecánicos
+
+Durante mucho tiempo ha sido habitual explicar la construcción tubular de los huesos largos dibujando la comparación con una viga cargada de un material rígido y homogéneo sostenido en los dos extremos (figura 1-16). En esta analogía las fuerzas de tensión, que tienden a romper el material, se concentran hacia la superficie inferior, mientras que las fuerzas de compresión, que tienden a aplastar y compactar el material, se concentran hacia la superficie superior. Estas fuerzas tienden a neutralizarse entre sí a lo largo del eje y cerca de él, donde el material es más o menos redundante. Puede ser eliminado o reemplazado por algún material más débil pero más ligero, como en un hueso largo. La analogía no es exacta, puesto que, para empezar, el hueso es un material compuesto, pero resulta útil como una primera aproximación. El diagrama (figura 1-16) muestra que las líneas de la fuerza compresiva y de tensión principales se cruzan
+
+PERES PAPES 21
+
+Figura 1-16. Patrón de líneas de esfuerzo compresivas (A) y tensiles (B) en una viga soportada en ambos extremos. Las fuerzas mayores (donde las líneas se acercan) ocurren en la mitad de la viga hacia las superficies.
+
+7 mA
+AA AA
+A
+
+4
+AAA
+EL EA
+
+Figura 1-17. Extremo proximal de un húmero de vaca, seccionado longitudinalmente, como ejemplo de la arquitectura del hueso es-ponjoso.
+
+de manera ortogonal hacia los puntos extremos del modelo; la arquitectura esponjosa de un hueso recuerda mucho el patrón teórico. De hecho, el patrón del hueso trabecular se ha descrito como la cristalización de las líneas de esfuerzo, una metáfora atractiva aunque falsa. Puesto que un análisis más detallado de la arquitectura esponjosa (figura 1-17) requiere materias que son tanto complicadas como sujetas a controversia, quizá sea más prudente dejar la discusión a los especialistas.
+
+El hueso compacto es un material compuesto plástico de considerable resistencia; es capaz de experimentar una gran deformación y recuperar su forma original. Cuando el hueso compacto se curva, las laminillas y las osteonas de las que está formado se someten en primer lugar a un esfuerzo cortante entre sí; si el hueso se curva demasiado, se presenta una ruptura en ángulos rectos a la línea del esfuerzo, que luego se disemina rápidamente para crear una fractura quebradiza. La mayoría de las fracturas son causadas por una curvatura excesiva, la cual somete a esfuerzo ambas caras del hueso, casi en la

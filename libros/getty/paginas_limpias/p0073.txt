@@ -1,0 +1,59 @@
+[44 General]
+
+los cuadrúpedos sólo son posibles en un grado muy limitado.
+
+La rotación es un término que se reserva para indicar el giro de un segmento alrededor del eje longitudinal de otro segmento, que constituye la articulación. Es muy típico en la articulación atlantoaxoidea.
+
+El lector debe considerar que todos estos movimientos están limitados por los ligamentos colaterales y accesorios, por los ligamentos extracapsulares e intracapsulares, por los meniscos y discos, por los músculos y por los mecanismos físicos de la biología. Para detalles más precisos véase el capítulo 5.
+
+Las articulaciones sinoviales se pueden clasificar por sus ejes de movimientos; esta clasificación considera la existencia de tres ejes.
+
+Un ejemplo de articulación uniaxial (un solo eje de rotación) es la articulación ginglima o por charnela (p. ej., la del codo, cuyo eje es transverso). La flexión y la extensión son sus principales movimientos, En una articulación trocoide o por eje, el movimiento es alrededor de un eje longitudinal, que circunda un vástago (p. ej., la unión atlantoaxial). . El movimiento puede ser biaxial, esto es, alrededor de dos ejes horizontales en ángulo recto uno con otro. En esta forma de unión se permite la circunducción, esto es, se describe un cono cuando se llevan a cabo los movimientos de flexión, abducción, extensión y aducción, pero no la rotación axial. En este tipo de articulación, condilar, un cóndilo o superficie articular ovoidea está embutido en una cavidad elíptica. Aunque recuerda una articulación en charnela, se permiten más movimientos (p. ej., la articulación de la rodilla). En la articulación elipsoide la circunferencia de la articulación recuerda una elipse. Es también una articulación biaxial; un ejemplo es la articulación antebraquiocarpal. Las superficies articulares son mayores en una dirección y en ángulo recto en la otra. En la articulación en cojinete (articulatio sellaris) las superficies están recíprocamente formando cojinetes cóncavos o convexos; representan un tipo de articulación biaxial. En éstas es posible la flexión, extensión, abducción, aducción y circunducción, pero no la rotación axial. La articulación carpometacarpiana del dedo gordo es citada como un ejemplo en el hombre y las articulaciones interfalangianas en el perro.
+
+Cuando el movimiento es multiaxial, se permite la circunducción y la rotación axial. La articulación de esfera y cavidad o esferoidal (enartrosis) nos proporciona un ejemplo clásico de una articulación. La superficie esférica de una articulación se mueve dentro de la cavidad de un hueso de la otra, alrededor de los tres ejes. Las articulaciones de la cadera y del hombro son ejemplos típicos.
+
+Una articulación que proporciona un deslizamiento simple o un movimiento deslizante, articulación plana (arthroidia), es aquella en que las superficies articulares son prácticamente planas, por ejemplo, la articulación de los pequeños huesos en la carpal y tarsal. Los movimientos son de deslizamiento de una superficie sobre otra, con la limitación de movimientos debidos a la presencia de una gruesa cápsula fibrosa.
+
+BIBLIOGRAFIA
+
+Barnett, C. H., D. V. Davies and M. A. MacConnaill. 1961. Synovial Joints: Their Structure and Mechanics. Springfield, IL, Charles C Thomas,
+
+Bressou, C., and O. Viladutiu, 1940, Sur la mécanogentse du cartllage articulafre, Bull. Acad. Vér France 13:1-4.
+
+Bressou, C., and O. Vladutiu. 1948. Sur la mécanogentse du cart-
+
+flage artículaire Femoro-Rotulten. Bull. Acad. Vét. France 21:
+
+261-267,
+
+Florentin, P., 1959. Archi des dispositifs de glí annexés aux tendons. Rec. Méd. Vét. 135:521-530.
+
+Gardner, E. 1950. Physiology of moveable joints. Physiol. Rev. 30:127-176.
+
+Gardner, E. 1953. Physiological mechanisms in moveable joints. Am. Acad. Orth. Surg. 10:251-261.
+
+Gardner, E. 1962. Structure and function of joints. J.A.V.M.A. 141:1234-1236.
+
+Komarek, V. 1955. The contribution to anatomy of the joínts in the limbs of the horse. Sbornik Zivocisna Vyroba 28:835-846.
+
+Kunzel, E. 1955. Rippenknorpelgelenke bei Schaf und Ziege, Anat. Anz. 102:25-28.
+
+Kunzel, E, 1961. Atypische Gelenkentwicklung. Anat. Anz. 110: 67-79.
+
+Lange, K. 1960. Die Entwickl der Rippenk pelgelenke beím Schwein. Anat. Anz. 108:172-201.
+
+MacConnaill, M. A. 1950. The movements of bones and joints. The synovial fluid and lts assistants. J. Bone Joínt Surg. 32B:244. Miller, M. E., G. C. Christensen and H. E. Evans. 1964, Anatomy of the Dog. Philadelphia, W, B. Saunders Company.
+
+Nomina Anatomica Veterinaria. 1968. Vienna, World Assoc. Vet. Anar.
+
+Nickel, R., and P. Langer. 1953. Zehengelenke des Rindes. Berliner u. Munch. tierárztl. Wochen, 14:237.
+
+O'Rahilly, R. 1957. The development of joints. Irish J. Med. Sel. Gth Ser (382):456-461.
+
+P: S. 1952. Li Injuries in the Caníne Stific Joint, a Clínical and Experimental Study. Thesis, Helsinki, Finland.
+
+Schroeder, E. F., and G. B. Schnelle. 1941. Veterinary radiography; the stifle Joint. No. Am, Vet. 22:353-360.
+
+Van Pelt, R. W. 1965. Comparative arthrology ín man and domestic animals. J.A.V.M.A. 147:958-967.
+
+Walmsley, T. 1928. The artícular hani J. Bone Joint Surg. 10:40, of the diar

@@ -1,0 +1,25 @@
+Fig. 5-4. Construcción del paralciogramo de fuerzas.
+
+OCIR) es la resultante de OA(F,) y OBIF,).
+
+actúa F,, OB a la misma escala. Completando el paralelogramo OBCA y trazando su diagonal OC, se representa R, que es la magnitud medida por la longitud de OC en la misma escala. F, y F, son los componentes de R, expresión que se utiliza muy frecuentemente en un problema dado, relacionado con los componentes de una fuerza dada en vez de usar la propia fuerza. Estos componentes son generalmente tomados a lo largo de dos líneas con 90”, que interseccionan la línea de la fuerza dada. Por ello, conociendo R (figura 5-5, que actúe en O y dos líneas, OA y OB a 90%, que se interseccionen con O, se encuentran los componentes, haciendo OC igual a R y completando el paralelogramo de fuerzas OBCA, el cual, en este caso, es un rectángulo, F, igual a OA y F, igual a OB serán los componentes rectangulares.
+
+El efecto neto de cualquier número Fí...Fa de fuerzas uniplanares (fig. 5-6) que actúen en cualquier punto se puede hallar tomando
+
+Biostática y biomecánica 57
+
+Fig. 5-5. Componentes de una fuerza.
+
+La fuerza OC(R) descompuesta en dos componentes OA(F,) y OBIFJ.
+
+los componentes de cada fuerza a lo largo de dos ejes rectangulares, OX y OY, que se encuentren en el punto de intersección, Si tomamos los componentes a lo largo de OX y OY encontraremos OX, F, cos a, F, cos d:, F, cos a,...F. cos d. a lo largo de OY F, sen «,, F, sen a,, F, sen a,...F. sen q. y “F cos a=R, y XF sen a=R, de tal forma que R2=/R+R
+
+Para encontrar el equilibrio, R, y R, deben ser cero.
+
+El momento de una fuerza dada F es la tendencia de una fuerza a girar el cuerpo sobre el que actúa alrededor de un eje dado, O (fig. 5-7). El momento es el producto de la magnitud de la fuerza y la longitud de una perpendicular trazada desde el eje de rotación a la línea de acción de la fuerza. Por tanto, en la figura 5-7 el momento F alrededor de O es (FXd) kg.
+
+El sentido del momento está referenciado por la dirección de rotación que tienen las
+
+Fig. 5.6. Fuerza neta de un sistema de fuerzas coplanar.
+
+R es la resultante de las fuerzas F,, F,, F,.

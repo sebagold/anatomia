@@ -11,7 +11,9 @@ Objetivo: resúmenes por tema de la materia, basados en los libros escaneados, g
 
 ## Reglas
 - **Nunca abrir los PDF de `pdf/`** ni renderizar páginas para leerlas. Todo el texto ya está en
-  `libros/<libro>/paginas/pNNNN.txt` (OCR, ~1k tokens por página). Leer solo las páginas necesarias.
+  `libros/<libro>/paginas/pNNNN.txt` (OCR crudo, ~1k tokens por página). Para leer, preferir
+  `libros/<libro>/paginas_limpias/pNNNN.txt` (mismo texto en párrafos, palabras cortadas unidas;
+  se regenera con `python -I tools/limpiar_ocr.py`). Leer solo las páginas necesarias.
 - El temario manda: `temario/contenidos_minimos.md` (IDs U1.1 … U4.7). Lo que no está ahí no se resume.
 - Para encontrar páginas: primero `temario/mapa.md`; si falta algo, `libros/<libro>/toc.md`; si no,
   `python -I tools/buscar.py "término" ["otro término"] [--libro dyce] [--top 15]`.
@@ -49,3 +51,5 @@ Fase 2 HECHA: 22 resúmenes en `resumenes/` + `INDICE.md` (con la lista de punto
 HTML + JS sin dependencias. `data.js`, `pages.js` y `figuras/` son GENERADOS: tras editar un resumen,
 correr `python -I tools/build_estudio.py` (y `tools/indice_resumenes.py`). Solo se editan a mano
 `index.html`, `app.css`, `app.js`. El progreso del usuario (leídos, tarjetas) vive en localStorage.
+Las figuras dentro del texto las agrega el build: por figura nombrada ("fig. 3-37") o por página citada
+puntualmente (≤3 págs.) si la leyenda comparte un término con el renglón.

@@ -32,7 +32,7 @@
   const norm = s => normKeep(s);
   const slug = s => norm(s).replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 64);
   const stripMd = s => s
-    .replace(/\[\[fig:[^\]]+\]\]/g, '')
+    .replace(/\[\[figs?:[^\]]+\]\]/g, '')
     .replace(/\[(?:dyce|getty)\b[^\]]*\]/gi, '')
     .replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')
     .replace(/\*\*|__|`|\\\*/g, '').replace(/(^|\s)\*(\S)/g, '$1$2').replace(/(\S)\*(\s|$)/g, '$1$2')
@@ -63,7 +63,8 @@
   const KEY = 'anat2:v1';
   let ST;
   try { ST = JSON.parse(localStorage.getItem(KEY) || '{}'); } catch (e) { ST = {}; }
-  ST.read = ST.read || {}; ST.cards = ST.cards || {}; ST.fs = ST.fs || 17;
+  ST.read = ST.read || {};
+  if (ST.noStrips) document.body.classList.add('no-strips'); ST.cards = ST.cards || {}; ST.fs = ST.fs || 17;
   const save = () => { try { localStorage.setItem(KEY, JSON.stringify(ST)); } catch (e) {} };
 
   const TOPICS = D.topics;
@@ -96,6 +97,22 @@
     }
     return out;
   }
+  // página impresa del libro (las citas internas usan la página del PDF)
+  const PP = D.pp || {};
+  const imp = (book, p) => (PP[book] && PP[book][p]) || null;
+  const impLabel = (book, p) => { const n = imp(book, p); return n ? `p${n}` : `p${p} (PDF)`; };
+  function citeLabel(c) {
+    let book = null;
+    return c.replace(/(dyce|getty)|p\.?\s?(\d+)(?:(\s*[-–]\s*)p?(\d+))?/gi, (m, bk, a, sep, z) => {
+      if (bk) { book = bk.toLowerCase(); return book === 'dyce' ? 'Dyce' : 'Getty'; }
+      if (!book) return m;
+      let A = +a, Z = z ? +z : null;
+      if (Z !== null && Z < A) Z = +(String(A).slice(0, String(A).length - String(Z).length) + Z);
+      const ia = imp(book, A), iz = Z !== null ? imp(book, Z) : null;
+      if (!ia || (Z !== null && !iz)) return m + ' (PDF)';
+      return 'p' + ia + (Z !== null ? '–' + iz : '');
+    });
+  }
   const figLabel = k => {
     const m = k.match(/fig_(\d+)-(\d+)/); const b = k.split('/')[0];
     return m ? `${b === 'getty' ? 'G' : 'D'} ${+m[1]}-${+m[2]}` : k;
@@ -108,13 +125,20 @@
     const keep = h => { ph.push(h); return `\u0000${ph.length - 1}\u0001`; };
     s = s.replace(/\\\*/g, () => keep('*'));
     s = esc(s);
+    s = s.replace(/\[\[figs:([^\]]+)\]\]/g, (m, ks) => {
+      const keys = ks.split(',').filter(k => D.figs[k]);
+      if (!keys.length) return '';
+      return keep(`<span class="figstrip" data-list="${esc(keys.join('|'))}">` + keys.map(k =>
+        `<button data-fig="${esc(k)}" title="${esc(figLabel(k) + ' · ' + (D.figs[k].cap || '').slice(0, 140))}"><img loading="lazy" src="${D.figs[k].src}" alt=""><span>${figLabel(k)}</span></button>`
+      ).join('') + '</span>');
+    });
     s = s.replace(/\[\[fig:([^\]]+)\]\]/g, (m, k) => keep(D.figs[k]
       ? `<button class="figchip" data-fig="${esc(k)}">${ICON.img}${figLabel(k)}</button>` : ''));
     s = s.replace(/`([^`]+)`/g, (m, c) => keep(`<code>${c}</code>`));
     s = s.replace(/\[((?:dyce|getty)\b[^\]]*)\]/gi, (m, c) => {
-      const lab = c.replace(/dyce/gi, 'Dyce').replace(/getty/gi, 'Getty').replace(/\s+/g, ' ');
+      const lab = citeLabel(c).replace(/\s+/g, ' ');
       const g = /^getty/i.test(c) ? ' getty' : '';
-      return keep(`<button class="cite${g}" data-cite="${esc(c)}" title="Ver la página del libro">${lab}</button>`);
+      return keep(`<button class="cite${g}" data-cite="${esc(c)}" title="Ver la página del libro (numeración impresa del libro)">${lab}</button>`);
     });
     s = s.replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (m, t, u) => {
       const tm = u.match(/^(U\d\.\d+)_.*\.md$/);
@@ -420,6 +444,7 @@
               <button class="btn ${ST.read[id] ? 'done' : ''}" id="t-read">${ICON.check} ${ST.read[id] ? 'Leído' : 'Marcar como leído'}</button>
               <a class="btn" href="#/repaso/${id}">${ICON.cards} Repasar este tema</a>
               ${t.figs.length ? `<button class="btn ghost" id="t-figs">${ICON.img} Ver figuras</button>` : ''}
+              ${t.md.includes('[[figs:') ? `<button class="btn ghost" id="t-strips">${ICON.img} ${ST.noStrips ? 'Mostrar' : 'Ocultar'} figuras en el texto</button>` : ''}
             </div>
           </header>
           <div class="prose" id="prose">${html}</div>
@@ -447,6 +472,11 @@
     };
     $('#t-read').onclick = toggleRead; $('#t-read2').onclick = toggleRead;
     if ($('#t-figs')) $('#t-figs').onclick = () => openLightbox(t.figs, 0);
+    if ($('#t-strips')) $('#t-strips').onclick = () => {
+      ST.noStrips = !ST.noStrips; save();
+      document.body.classList.toggle('no-strips', !!ST.noStrips);
+      $('#t-strips').innerHTML = `${ICON.img} ${ST.noStrips ? 'Mostrar' : 'Ocultar'} figuras en el texto`;
+    };
 
     // TOC: los enlaces no cambian de ruta, solo desplazan
     $$('.toc a').forEach(a => a.onclick = e => {
@@ -847,7 +877,7 @@
     const img = $('.lb-stage img', ov); img.src = f.src; LB.setZoom(1);
     $('.lb-count', ov).textContent = LB.list.length > 1 ? `${LB.i + 1} / ${LB.list.length}` : '';
     $('.lb-bar .cap', ov).innerHTML = `<b>${figLabel(k)}</b> — ${esc(f.cap || 'Sin leyenda')}
-      <div class="src">${esc(D.books[f.book])} · pág. PDF ${f.page} · leyenda de OCR (puede tener errores) · rueda o clic para hacer zoom</div>`;
+      <div class="src">${esc(D.books[f.book])} · pág. ${imp(f.book, f.page) || '?'} del libro (PDF ${f.page}) · leyenda de OCR (puede tener errores) · rueda o clic para hacer zoom</div>`;
     $('#lb-src').onclick = () => openSource([{ book: f.book, p: f.page }], 0);
   }
   function lbGo(d) { if (!LB) return; LB.i = (LB.i + d + LB.list.length) % LB.list.length; lbShow(); }
@@ -868,7 +898,7 @@
         <button class="icon-btn" id="src-prev" title="Anterior">${ICON.left}</button>
         <button class="icon-btn" id="src-next" title="Siguiente">${ICON.right}</button>
         <button class="icon-btn" id="src-x" title="Cerrar">${ICON.x}</button></div>
-      ${pages.length > 1 ? `<div class="drawer-tabs">${pages.map((p, k) => `<button data-k="${k}">${p.book === 'dyce' ? 'Dyce' : 'Getty'} p${p.p}</button>`).join('')}</div>` : ''}
+      ${pages.length > 1 ? `<div class="drawer-tabs">${pages.map((p, k) => `<button data-k="${k}">${p.book === 'dyce' ? 'Dyce' : 'Getty'} ${impLabel(p.book, p.p)}</button>`).join('')}</div>` : ''}
       <div class="drawer-b"><div class="empty">Cargando…</div></div></div>`);
     $('.ov-dim', ov).onclick = closeOverlay; $('#src-x').onclick = closeOverlay;
     if (prevOv) $('#src-back').onclick = () => openLightbox(prevOv.list, prevOv.i);
@@ -876,7 +906,7 @@
     const show = () => {
       const pg = pages[cur]; const key = `${pg.book}:${pg.p}`; const rec = P && P[key];
       $('.drawer-h b', ov).textContent = D.books[pg.book];
-      $('.drawer-h small', ov).textContent = `Página PDF ${pg.p}${rec && rec.imp ? ` · impresa ${rec.imp}` : ''}${pages.length > 1 ? ` · ${cur + 1} de ${pages.length} citadas` : ''}`;
+      $('.drawer-h small', ov).textContent = `Página ${imp(pg.book, pg.p) || '?'} del libro · PDF ${pg.p}${pages.length > 1 ? ` · ${cur + 1} de ${pages.length} citadas` : ''}`;
       $$('.drawer-tabs button', ov).forEach(b => b.classList.toggle('on', +b.dataset.k === cur));
       const on = $('.drawer-tabs button.on', ov); if (on) on.scrollIntoView({ block: 'nearest', inline: 'nearest' });
       $('#src-prev').disabled = cur === 0; $('#src-next').disabled = cur === pages.length - 1;
@@ -925,7 +955,8 @@
     if (f && !f.closest('.drawer-figs')) {
       e.preventDefault(); peek.classList.remove('on');
       const t = CUR && T[CUR];
-      const list = t && t.figs.includes(f.dataset.fig) ? t.figs : [f.dataset.fig];
+      const strip = f.closest('.figstrip');
+      const list = strip ? strip.dataset.list.split('|') : (t && t.figs.includes(f.dataset.fig) ? t.figs : [f.dataset.fig]);
       openLightbox(list, list.indexOf(f.dataset.fig)); return;
     }
     const c = e.target.closest('.cite');

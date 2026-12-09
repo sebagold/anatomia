@@ -1,0 +1,29 @@
+N
+FA]
+: A
+ra eo R
+. 1
+7
+W 1
+r B
+B 8
+L L
+c [a
+c L
+Fig. 5-23
+
+En A) N es la reacción resultante de la fuerza ejercida por un cuerpo, B, sobre un cuerpo, C; en B) el cuerpo, B, ejerce la fuerza, H, contra el cuerpo, C, que está contrarrestada por la resistencia friccional, S. R es la resultante de Sy M ue actúan bajo un ángulo, 4, con la línea de trabajo N. En C) el deslizamiento del cuerpo, B, sobre C puede ser evitado por los Jigamentos L. En D) el deslizamiento del cuerpo, B, sobre C puede evitarse por una cresta central (verticilo) sobre tación. Si tenemos en cuenta los efectos del bajo coeficiente de fricción y los requisitos para el establecimiento del equilibrio, está claro que la tolerancia de desviación de la línea de acción de la fuerza en las articulaciones es directamente proporcional al grado de curvatura de las superficies articulares.
+
+El conocimiento de la distribución de fuerzas sobre las superficies articulares tiene una importancia directa en todas las investigaciones que se llevan a cabo sobre la relación entre condiciones normales de trabajo y desórdenes funcionales en los cartílagos articulases. El método de cálculo es más bien complicado y se sale un tanto del alcance de este capítulo. (Y. Pauwels, 1965, para el ser humano; Badoux, 1970a, 1971, para la articulación del codo equino y la articulación mandibular canina.) Hablando en términos generales, los valores más altos de fuerza se encuentran en las partes del cartílago que están más próximas a la línea de acción de la carga resultante.
+
+Aunque se han llevado a cabo numerosas investigaciones sobre las relaciones entre fuerZa anormal, fatiga de los elementos que constituyen las articulaciones y la artrosis, no
+
+Biostática y biomecánica 67 existe una clara evidencia para establecer una acción directa entre los factores puramente mecánicos y las enfermedades de las articulaciones.
+
+BIOMECANICA DE LAS ESTRUCTURAS MICROSCOPICAS
+
+METODOS
+
+Desde el punto de vista estático, los huesos son barras, bien sólidas o huecas, sujetas a una moderada tendencia a la curvatura y en condiciones de carga excéntrica. Según este concepto, se pueden aplicar algunas características peculiares de las estructuras microscópicas del aparato locomotor. Se ha demostrado que es posible calcular la cantidad de fuerza en unas secciones determinadas del plano. Sin embargo, estos métodos son bastante laboriosos, consumen mucho tiempo y no es sorprendente por ello que las técnicas de visualización directa y de la intensidad de las fuerzas hayan sido investigadas últimamente.
+
+En uno de los métodos iniciales, modelos de huesos a escala, construidos de goma, se recubrieron con una delgada película de estearina o parafina. Cuando estos modelos sostenían cargas que causaban la consecuente deformación, las películas mostraban unas fisuras características, Las líneas de acción de las fuerzas principales (tensora y compresiva) pueden ser vistas en ángulos de 45* a la dirección de la serie de fisuras. También es posible usar preparaciones originales en vez de' modelos. Aparte de aquéllos ampliamente utilizados y a menudo modificados como las técnicas de «recubrimientos a la fuerza», hay un método muy útil que depende del hecho de que los materiales transparentes específicos (vidrio, plexiglás, celuloide y resinas fenolformaldebído artificiales: nombre comercial Dekorit, Baquelita, etc.) son birrefringentes cuando están sujetos a unas cargas. El modelo construido con uno de estos materiales se somete a una presión en un armazón metálico de un polariscopio (fig. 5-24), situados entre dos filtros de polarización variable, el polarizador (P) y analizador (A) (fig. 5-25). Una onda plana polarizada (P) se envía a través del modelo (M) y su acción birrefringente resuelve la onda en los dos componentes, que son colineales con las direcciones de las fuerzas principales o, y 9. Las líneas que marcan la diferencia, 0,-0,, tienen un valor cons-

@@ -1,0 +1,40 @@
+Clase:
+
+Subclase:
+
+Infraclase:
+
+Orden:
+
+Suborden:
+
+Infraorden:
+
+Familia:
+
+Subfamilia:
+
+Género:
+
+Especie:
+
+Mammalia
+Theria
+Eutheria
+Artiodactyla
+Ruminantia
+Peccra
+
+Bovidae
+
+VACUNO OVEJA
+Bovinae Caprinae
+Bos Ovis
+
+taurus aries
+
+CABRA
+
+Caprinae
+
+Capra hircus

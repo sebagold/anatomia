@@ -1,0 +1,35 @@
+[60 General]
+
+que aproximadamente representa: K=% (cosa+cosa,) F.XsJ (8)
+
+en la que a y a, son los ángulos de pinación al principio y final de la contracción, F. la fuerza de las fibras individuales y s el recorrido del tendón.
+
+La potencia, P, es el trabajo realizado en una contracción dividido por el tiempo que dura el acortamiento; la resultante se expresa en watios:
+
+K (en julios)
+
+-=- ? (en segundos) Watt 0)
+
+(se pueden encontrar trabajos muy interesantes sobre este tema en Williams and Lissner, 1967).
+
+FUERZA Y TENSION
+
+Supongamos que F es la fuerza que se ejerce en un ángulo a por un tendón sobre un hueso (fig. 5-12). Esta fuerza puede resolverse en una fuerza normal, N=F sena, que actúa a lo largo de la superficie 'del hueso y una fuerza de empuje, H=F cosa, que actúa perpendicularmente en la superficie del hueso. Supongamos que XX sea un plano perpendicular al eje longitudinal del hueso, su á definid
+
+Fig. 5-12. Un músculo ejerce una fuerza F en el eje de un hueso largo.
+
+La fuerza en el hueso est los de la fuerza dividido por el área de superficie de su sección XX,
+
+DO l
+
+W | Me [ 6 6,= =L+
+
+Fig. 5-13. Representación gráfica de fuerza.
+
+N En la figura superior, la fuerza Tm en la figura central, es la fuerza tensil en el lado izquierdo , en el lado derecho, la fuerza compresiva; en la figura inferior se combinan las fuerzas de las figuras superior y media. sección con el hueso tiene un área de 1 cm”. El material XX está sometido a la acción de tensión de las fuerzas y la reacción del hueso a esta tensión se llama fuerza. La fuerza, N, es equivalente a una fuerza paralela igual, N, en el centro, O, de la sección y un acoplo, NN, que tiene un momento, NX. Aparentemente, en la sección, está bajo fuerza normal, N, bajo fuerza de empuje, H, y sostiene una tendencia a curvarse, M1, como resultante del acoplo. La fuerza en XX está constituida de la forma siguiente:
+
+1. Hay una fuerza normal, 0.= —kg/enr”, que es compresiva o tensil, dependiente del sentido de las fuerzas de tensión. En el caso que consideramos, la flecha apunta lejos de XX; por tanto, o es una fuerza tensil.
+
+2. Hay una fuerza de esfuerzo, == kg por cm*.
+
+3. El momento de curvatura, M>=N Xu, causa una fuerza compresiva en el lado dere-

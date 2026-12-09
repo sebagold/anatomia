@@ -1,0 +1,37 @@
+[Capítulo 8 Sistema nervioso 297]
+
+«€, >»
+[
+4 ú NA
+1 E
+E
+¿+
+LI t —
+rana
+(ob:
+Y ! : 1 (neo)
+1
+HE
+2 I -
+Na
+Fara
+IA
+I l
+
+Figura 8-42. Esquema simplificado de las proyecciones extralemniscales que ascienden desde la médula espinal al telencéfalo. Las líneas continuas negras y las blancas representan las proyecciones dentro del sistema lateral; las líneas negras discontinuas representan las proyecciones bilaterales y multisinápticas dentro del sistema medial. El tracto (paleo)espinotálamico no está representado en el esquema. 1, Tracto espinotalámico; 2, tracto espinocervicotalámico; 3, tracto espinorreticulotalámico.
+
+Sistema extralemniscal
+
+El sistema extralemniscal transporta un segundo grupo de modalidades aferentes somáticas, caracterizadas por una propagación más lenta y una localización menos precisa del origen de los estímulos. La información transmitida se relaciona con las variedades más burdas del tacto y la presión, con la temperatura y con el dolor. Los axones primarios de este sistema terminan en neuronas de las astas dorsales dentro de un segmento o dos de “entrada”. La información es procesada a través de varias interneuronas antes de abandonar el asta dorsal (figura 8-6). Los axones de la neurona de segundo nivel pasan luego a la sustancia blanca de la médula espinal y ascienden a centros encefálicos más altos. La proyección de señales de dolor desde la médula espinal hacia el cerebro se realiza a través de múltiples sistemas ascendentes, que pueden dividirse en grupos medial y lateral por sus proyecciones.
+
+Los tractos del grupo medial tienden a proyectarse dentro del centro del neuroeje a nivel del sistema límbico. El grupo comprende el tracto espinotalámico (figura 8-42), que se proyecta dentro de los núcleos talámicos mediales e intralaminales, el tracto espinorreticular, compuesto de haces de fibras localizados bilateralmente dentro de las zonas ventral y ventrolateral de la sustancia blanca espinal y que terminan en la formación reticular del tallo encefálico a la altura rostral del diencéfalo, y un grupo de vías propioespinales organizado de manera laxa que se origina y termina en la sustancia gris espinal y forma un sistema de fibras ascendentes multisináptico. El grupo medial, en contraste con el lateral, muestra muy escasa variación entre los vertebrados.
+
+Figura 8-43. Representación tridimensional de la proyección extralemniscal en el perro. 1, Nervio (espinal); 2, asta dorsal de la médula espinal; 3, tracto espinotalámico; 4, nervio trigémino; 5, núcleo del tracto espinal del nervio trigémino; 6, parte medial del núcleo talámico caudoventral; 7, corteza somatosensitiva.
+
+El grupo lateral comprende también tractos que se proyectan sobre el complejo nuclear caudoventral medial (CVM) del tálamo y desde ahí a la neocorteza: el tracto espinotalámico, el sistema espinocervicotalámico y la vía de la columna dorsal de segundo orden (figuras 8-42 y 8-43).
+
+El tracto (neo)espinotalámico constituye el tracto clásico del dolor de los primates, incluido el ser humano. Está totalmente cruzado y asciende sobre la cara del asta ventral hacia el CVM.
+
+El sistema espinocervicotalámico está bien desarrollado en los mamíferos subprimates, en particular en los carnívoros. Los axones de segundo orden ascienden de manera ipsolateral como el tracto espinocervical, que ocupa el cuadrante dorsolateral de la sustancia blanca y termina en el núcleo cervical lateral, localizado en la unión de la médula espinal y el tallo encefálico. Los axones que se originan de este núcleo cruzan la línea mediana y siguen por el lemnisco medial hasta terminar en el CVM, en donde se superponen al sitio de proyección del tracto (neo)espinotalámico.
+
+El tercer sistema se ha encontrado en los gatos. Se compone de axones de segundo orden que, de manera sorprendente, ascienden a través de las columnas dorsales; además de no ser nocisensibles, están compuestas principalmente de aferentes primarios. Los axones postsinápti-

@@ -2,3 +2,6 @@
 pdf/649082628-Anatomia-Veterinaria-4ed-DYCE.pdf
 pdf/520041793-Anatomia-de-Los-Animales-Domesticos-Tomo-1-5-Edicion-Robert-Getty.pdf
 pdf/649082628-Anatomia-Veterinaria-4ed-DYCE.pdf
+
+__pycache__/
+*.pyc

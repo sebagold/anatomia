@@ -1,0 +1,35 @@
+[Capítulo 8 Sistema nervioso 273]
+
+responden principalmente al estiramiento y a los estímulos químicos. Las fibras de esta división se encuentran en los nervios craneanos III, V, VII, IX y X, en algunos nervios simpáticos y parasimpáticos y en todos los nervios espinales.
+
+Las vías aferentes viscerales especiales se originan en los órganos de los sentidos especiales del olfato y el gusto. Las fibras que transportan información de olores están confinadas en el nervio olfatorio y las que transportan información gustativa se limitan a un pequeño grupo de nervios craneanos.
+
+Los sistemas eferentes se dividen de manera más sencilla.
+
+Las vías eferentes somáticas conducen a músculos estriados de origen somítico y branquiomérico.*
+
+Las vías eferentes viscerales conducen hacia el músculo liso de vísceras y vasos, al músculo cardiaco y a las glándulas. La mayoría de estos órganos reciben una doble inervación a través de las divisiones simpática y parasimpática del sistema nervioso autónomo (pág. 327), las cuales con frecuencia se describen como antagonistas, aunque la palabra “equilibradoras” podría sugerir mejor su función cooperativa. Las fibras eferentes viscerales de la división simpática abandonan el sistema nervioso a través de los nervios espinales en las regiones toracolumbares de la médula; las de la división parasimpática se limitan a un pequeño grupo de nervios craneanos y al contingente sacro de los nervios espinales. Sin embargo, muchas fibras eferentes viscerales luego se unen a otros nervios de manera que finalmente logran una distribución periférica muy amplia.
+
+SOMATOTOPÍA
+
+Las fibras nerviosas y cuerpos celulares dentro de muchos tractos y núcleos retransmisores, y dentro de áreas de las cortezas cerebral y cerebelosa sobre las que se proyectan, preservan muy ordenadamente y punto por punto disposiciones que reflejan la topografía de las partes del cuerpo de donde surgen los impulsos aferentes o a las que se transmiten los impulsos eferentes. Esas fibras y cuerpos celulares no siempre (o incluso casi nunca) reproducen las verdaderas proporciones, pero representan las partes del cuerpo en cuanto a las densidades de su inervación. Las representaciones toman la forma de caricaturas grotescas, a veces conocidas como homúnculos (aunque animálculos es un término que encajaría mejor en la anatomía veterinaria), en los que partes muy sensibles, tales como los labios y el hocico del caballo, o aquellas capaces de movimientos muy refinados y precisos, como los dedos de un ser humano o la cola prensil de un mono, son de tamaño exagerado. El concepto de somatotopía es de gran importancia cuando se considera el significado de lesiones patológicas en el proceder neuroquirúrgico y en la estimulación experimental.
+
+*Este término identifica estructuras que se originan en los arcos branquiales en serie.
+
+MORFOLOGÍA GENERAL Y EMBRIOLOGÍA
+
+DEL SISTEMA NERVIOSO CENTRAL
+
+EXAMEN INTRODUCTORIO
+
+El encéfalot y la médula espinal+ son continuos, sin ninguna demarcación clara. El encéfalo es un órgano muy irregular, cuya forma se ajusta muy aproximadamente a la cavidad craneal en la que se aloja, mientras que la médula espinal, delgada y alargada, tiene un aspecto más regular y uniforme.
+
+El tamaño del encéfalo no guarda una relación constante con el del animal al que pertenece, pero es relativamente más pequeño en las especies grandes y es proporcionalmente mayor en los mamíferos más avanzados. Lo que resulta significiativo es el peso relativo. El cociente de peso encefálico entre peso corporal es del orden de 1:50, 1:200 y 1:800 en ser humano, perro y caballo, en ese orden. Como regla, el peso se reduce con la domesticación; el proceso no puede revertirse devolviendo los animales domesticados a la vida silvestre. Un significado más obvio se corresponde con el desarrollo relativo de partes determinadas del encéfalo; existe un predominio relativo de las partes “más nuevas” (en el sentido filogenético) y de manera específica del encéfalo en los mamíferos en general, y en los mamíferos “superiores” en particular, cuando se hace la comparación con las formas inferiores. El gran tamaño y la complejidad de los hemisferios cerebrales humanos proporcionan el ejemplo extremo de esta tendencia evolutiva (figura 8-7).
+
+Enseguida se darán descripciones más detalladas de las partes del sistema nervioso central, pero una primera apreciación de ellas se verá facilitada por una revisión inicial del encéfalo como un todo, seguida de una consideración sobre su desarrollo. Es conveniente hacer referencias continuas a las figuras para localizar e identificar las estructuras nombradas.
+
+Cuando se observan desde una posición dorsal, los rasgos dominantes del encéfalo son los hemisferios cerebrales y el cerebelo; sólo una parte pequeña de la médula oblongada (bulbo raquídeo) es visible en continuidad con la médula espinal (figura 8-20). Los hemisferios cerebrales, semiovoides, están separados entre sí por una fisura longitudinal mediana profunda y del cerebelo por una fisura transversa; cuando el encéfalo está in situ, ambas fisuras están ocupadas por pliegues de la membrana duramadre, rígida, que reviste la cavidad craneal.
+
+TEl término oficial, encéfalo, se refiere a la porción intracraneal del sistema nervioso; proporciona una raíz ampliamente utilizada, p. ej. en encefalitis y electroencefalografía.
+
++El término oficial es médula espinal. Por desgracia, médula se utiliza en diferentes contextos (médula ósea, médula espinal, médula oblongada).
