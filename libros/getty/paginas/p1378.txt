@@ -1,0 +1,385 @@
+Carpo epiglótico, 138, 567-568, 10241025, 1419, 1716, 2075.
+
+——base, 1025, 1716.
+
+—— superficie laringea, 1025, 1716.
+
+——- lingual, 1025, 1716,
+
+—escapular, 309, 1581.
+
+— escutiforme, 1327, 1561, 1940.
+
+—— oído externo, 1327.
+
+— interaritenoideo, 139, 1420.
+
+—intermedio, órgano canto, 2082.
+
+— laringe, 137-139, 564-568, 10211025, 1417-1419, 1714-1716,
+2074-2075.
+
+— manubrio, 305, 829.
+
+—- membrana nictitante, 1321.
+
+— nasal, 559, 560, 1017, 1375, 1414,
+1710.
+
+— precricoides, 2074,
+
+—iroides, 137-138, 565, 566, 10221024, 1418, 1714-1715, 2075.
+
+—- cuerno, 565, 1024, 1714.
+
+—- cuerpo, 1022.
+
+—— láminas, 1022, 1714,
+
+—— prominencia laríngea, 1024,
+
+— traqueal, 2080.
+
+— trompa auditiva, 804,
+
+— ungular medial y lateral, 332.
+
+— vomeronasal, 1951,
+
+— xifoides, 32, 305.
+
+Carúncula lacrimal, 259, 782, 1306,
+1913.
+
+— sublingual, 511, 526, 959, 963, 1689.
+
+— uterina, 1052,
+
+Casco, borde basal, 812.
+
+—— cóncavo, 813.
+
+—— convexo, 812.
+
+—- coronario, 811,812.
+
+— bulbo, 811, 814.
+
+— corion, 814-817.
+
+— estructura, 283, 814.
+
+— lámina epidermal, 811.
+
+— palma, 812, 814
+
+— pared, 810-811.
+
+— parte inflexa medial lateral, 811.
+
+— perioplo, 811, 812.
+
+— ranilla, 813, 814.
+
+— superficie basal, 814.
+
+——externa, Sl,
+
+——interna, 811.
+
+— surco coronario, 811.
+
+—-— perióplica, 811-812.
+
+— tubos córneos, 814.
+
+— Zona blanca, 812.
+
+Cauda. v. Cola.
+
+Cavidad abdominal, 113-114.
+
+——ganglios autónomos, 776-779,
+1287-1289, 1292-1294, 12971299, 1547-1549, 1901, 1902,
+1905.
+
+——plexos autónomos, 776-779, 12871289, 1292-1294, 1297-1299,
+1547-1549, 1901-1903, 1905.
+
+— bucal, 118-124, V. también Boca.
+
+—celómica, 99-111, 2026-2034,
+
+—— desarrollo, 100-111,
+
+—-—extraembrionaria, 101.
+
+—— intestinal, 2029, 2032-2034.
+
+— conchal, 1561, 1940.
+
+— costal, esternón, 305.
+
+—— estructura, 305.
+
+—craneal, 385-386, 857, 1363, 1377,
+1625.
+
+Cavidad craneal articular, 294.
+—- paredes, 385-386.
+
+— - Surcos transversos, 385.
+
+— endotorácica, 575-578.
+
+— faringea, 124-125,
+
+—- sena piriforme, 1718.
+
+— glenoidea escapular, 310-830.
+— hepática dorsal, 2029-2031.
+—— ventral, 2031-3032.
+
+—laríngea, 137, 143-146, 1027,
+1421-1422, 1712, 1718-1719,
+2074.
+
+——arterias, 1718.
+
+—- compartimiento caudal, 1718.
+—- entrada, 1027, 1028.
+
+—— fosa lateral, 1718.
+
+—- nervios, 1718-1719.
+
+—- Vasos linfáticos, 1719.
+
+—- venas, 1718-1719.
+
+—— vestibulo, 1718.
+
+- medular cúbito, 322.
+
+—— hueso largo, 22, 23.
+
+— nasal, anatomía comparada, 136.
+
+--aparato lagrimal, 2066-2067,
+2069, 2070, 2071.
+
+——arterias, 135, 563, 1021, 1417,
+1714.
+
+—-cartilago accesorio medio, 1019,
+1415-1417,
+
+—- coana, 2066, 2070, 2071.
+
+—- conchas, 1415-1416.
+
+—— desarrollo, 136.
+
+—- forma, 2069.
+
+—— funciones, 135-136, 2069-2072.
+
+—- fundus, 1415.
+
+—— límites, 132.
+
+—- membrana mucosa, 1713.
+
+—- nervios, 135, 563, 1021, 1417.
+
+—— pared dorsal, 387.
+
+——— ventral, 387.
+
+—— parte cartilaginosa, 1415.
+
+—-- membranosa, 1415,
+
+———ósea, 1415.
+
+—— pliegue basal, 1416.
+
+——— ventral, 1416, 1712.
+
+——región olfatoria, 562, 1020, 1416,
+1713, 2064, 2065, 2068, 2072.
+
+———respiratoria, 558-563, 1020,
+1416, 1713, 2064,
+
+—- Vasos linfáticos, 563, 1417, 1714.
+
+—- venas, 563, 1021, 1417, 1714.
+
+—- vestíbulo, 1713.
+
+—oral. Y, Boca.
+
+— pélvica, 114-115.
+
+—- ganglios autónomos, 779-780,
+1290, 1295, 1299, 1550, 1903,
+1906.
+
+-—plexos autónomos, 779-780,
+1290, 1295, 1299, 1550, 1903,
+1906.
+
+— pericárdica, 101, 2159.
+
+— peritoneal, 115.
+
+— pleural. V, Pleura.
+
+—serosa mediastinica, 149,
+
+— subaracnoidea, 254,
+
+— subdural, 254. ;
+
+- timpánica, Y, Osiculos auditivos.
+—- membrana, 1943,
+
+—— osículos, ligamentos, 1946.
+
+. ——- músculos, 1946,
+
+—— pared carotídea, 802.
+——- laberíntica, 802.
+
+Indice alfabético de materias DA
+
+Cavidad timpánica, pared mastoidea,
+802
+
+——- tegmentaria, 802,
+
+——- yugular, 802.
+
+—- promontorio, 802.
+
+—— propia, 1328.
+
+— — ventana coclear. V, Oído medio.
+
+——— vestibular, 802.
+
+—lorácica, 32, 113, 146-150, 574584, 1030-1039, 1423-1424,
+1487-1488, 1720-1721, 18141815, 1823-1825.
+
+—— entrada, 1030, 1720.
+
+——linfocentro, 1141-1144, 1157,
+1167-1172, 1487-1488, 18141815, 1823-1825.
+
+—— paredes, 1720.
+
+-- mm y fascia endotorácica, 575,
+57
+
+—-—salida, 1030, 1720,
+
+—— sección transversal, 103.
+
+— uterina, 610.
+
+— vaginal, 598.
+
+Cavum. V. Cavidad.
+
+Células q, 178,
+
+—B, 178.
+
+—8, 178
+
+— cartilaginosas, 24.
+
+—— nutrición, 24.
+
+— ciliadas, oviducto izquierdo, 2134.
+
+— endocrínas, ovario izquierdo, 2130.
+
+—F, 178.
+
+— gustativas, 809.
+
+— intersticiales, 2130.
+
+—— testículos, 2113.
+
+— Leydig, 179.
+
+—olfatorias, 809.
+
+— Purkinje, 239-240.
+
+— Sertoli, 179.
+
+Celulillas etmoidales, 1363, 1379-1380.
+
+Cemento, 120, 122, 123.
+
+Centro linfáticos. V. Linfocentro.
+
+Cerebelo, 231, 238, 239-241,
+712-715, 1186-1187, 1501-1502,
+1837-1841, 2221.
+
+— aspectos funcionales, 241.
+
+— cíngulo, 714.
+
+— córtex, 239, 714.
+
+—culmen, 713, 1187.
+
+— fibras conexión, 240-241.
+
+— fisuras primarias, 713, 1186.
+
+— hemisferios, 1186.
+
+— lóbulos, 712-713.
+
+— pedúnculos, 238, 712, 714.
+
+— pirámide, 1187.
+
+— Úvula, 713,
+
+— vermis, 713.
+
+Cerebro, bulbo raquídeo. V. Mielencéfalo.
+
+— cavidades, 251.
+
+— células y fibras nerviosas, 249,
+
+— cerebelo. V. Cerebelo.
+
+— círculo arterial, 647, 1772,
+
+—córtex, 239, 246, 719, 1844.
+
+— crura, 242.
+
+— cuerpo calloso. Y. Cuerpo calloso.
+
+— — estriado. Y, Cuerpo estriado,
+
+— derivados partes principales, 231 1.
+
+— diencéfalo. V. Diencéfalo.
+
+— divisiones, 248.
+
+— duramadre, 255.
+
+— encéfalo. Y. Encéjalo.

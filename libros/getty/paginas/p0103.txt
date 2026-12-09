@@ -1,0 +1,75 @@
+74 General
+
+Fig. 5-32. Relación entre fricción en el pie
+y equilibrio en una articulación intervertebral, L.
+
+Si Rm pasa dorsalmente a la articulación, ésta intenta extender la columna; si pasa ventralmente, intenta flexionar el
+dorso; si pasa a través de L, el momento es 0
+
+de los cuartos traseros); R pasa bien dorsal o
+ventralmente desde una articulación intervertebral o a través de ella, L, dependiente de la
+magnitud de S. De acuerdo con esto, Ro: tiene un momento negativo acerca de L y tiende
+a flexionar el dorso; R.. tiene un momento
+positivo en L y trata de extender las vértebras,
+Si Ru: pasa a través de L, el momento es cero.
+
+Existe una relación definida entre la forma de los cuerpos vertebrales y la tensión
+impuesta sobre ellos por las acciones ejercidas por los músculos intrínsecos y extrínsecos, La diáfisis y epífisis de los cuerpos
+vertebrales obtienen su forma definida en
+el período posnatal. En el momento del nacimiento, la columna vertebral está formada
+por un número de elementos rígidos — diáfisis — y el correspondiente número de «zonas adaptativas» intercaladas de las que surgen las epífisis, los anillos fibrosis y los núcleos pulposos. La forma final de estas zonas
+está determinada por la intensidad de osificación y, por tanto, depende de la distribución de fuerzas sobre las secciones del plano
+de las zonas epifisiales. El centro de rotación
+entre dos vértebras adyacentes está en el núcleo pulposo y el equilibrio requiere que la
+fuerza resultante pase a través de aquel centro. Esto significa que en condiciones normales los cuerpos vertebrales están bajo: una
+compresión central, lo cual refleja el acoplo
+consiguiente de las celdillas de los cuerpos esponjosos y las líneas de fuerza compresiva
+principal. Con referencia a lo que dijimos
+
+acerca de la excentricidad de la carga, se
+puede demostrar que la excentricidad máxima de los núcleos pulposos, dentro de los
+discos intervertebrales durante la flexión o
+extensión de las vértebras, es la cuarta parte
+del radio de la sección del cuerpo vertebral,
+bien en dirección ventral o dorsal (Badoux,
+1965, 1968a y b, 1969).
+
+La región cervical es una zona de particular
+interés. La cabeza y cuello de los mamiferos
+puede ser mecánicamente interpretada como
+una viga de carga, fija en uno de sus extremos.
+La arquitectura de la región se compara a la
+del arco y cuerda, invertidos; el arco tiene su
+equivalente en las vértebras cervicales, sus
+ligamentos cortos y los músculos hipoaxiales;
+la cuerda, en los músculos epiaxiales, sostenidos por el ligamento de la nuca.
+
+En los animales pequeños, la fuerza de los
+músculos epiaxiales es suficiente para mantener en posición la cabeza y el cuello, pero en
+los carniceros y los ungulados hay un ligamento en la nuca distinto, Este ligamento está
+parcialmente asociado con la longitud absoluta del cuello y el tamaño de la cabeza, pero
+está también en relación con el grado de desarrollo del ligamento y el tamaño absoluto del
+animal, Cuando un cuerpo aumenta, digamos
+un factor X, la fuerza muscular como función
+de la zona de la sección se aumenta en su
+cuadrado (X*), pero el peso del cuerpo aumenta en el cubo (X:). Como quiera que el
+momento de las fuerzas ejercidas por los
+músculos cervicales epiaxiales acerca de la articulación intervertebral entre C; y T, debe
+ser igual al peso de la cabeza, se ajusta la
+distancia perpendicular entre el vector de
+aquel peso y la citada articulación intervertebral; este momento aumenta en la cuarta
+potencia, mientras que en la fuerza muscular
+aumenta en el cuadrado. En los pequeños
+chevrones (Tragulidae), existe también un ligamento de la nuca distinto y, por tanto, la
+influencia del tamaño absoluto del animal sobre el desarrollo del ligamento de la nuca es
+de naturaleza complicada.
+
+Mecanismo de suspensión del tórax y el hombro
+
+Aunque es común tratar separadamente el
+tórax y el cinturón de la espalda, la relación
+mecánica entre el mecanismo de suspensión
+del miembro torácico y la pared torácica están tan estrechamente combinadas que su
+estudio conjunto es necesario.
+
+La multitud de funciones en los movimientos ventilatorios del tórax — protección del co-

@@ -1,0 +1,55 @@
+ESTRUCTURA DE LA CAPA CORTICAL
+DE LOS HUESOS
+
+La capa cortical de los huesos, especialmente en los animales jóvenes, puede estar formada de pequeñas unidades estructurales denominadas osteones. Estos están formados de
+un número de lamelas concéntricas alrededor
+del canal haversiano y están cementadas junto a una sustancia intermedia fibrilar. El método de la hendidura denota que los osteones
+se encuentran orientados con su eje mayor
+paralelo con el mismo eje del hueso, y son paralelos también con las fibras periostales de
+colágeno que se extienden durante el crecimiento en longitud. Cuando un hueso sostiene una carga en el centro, las líneas de acción de la tensión compresiva que se induce
+van paralelas al eje mayor. Por tanto, se puede concluir que la dirección de los osteones
+coincide con las líneas de fuerza compresivas 0, en otros términos, que revelan un modelo trayectorial. Esta conclusión, sin embargo, es un tanto incorrecta, ya que hemos
+demostrado que los huesos, especialmente los
+largos, están sujetos a una moderada curvatura y sometidos a una carga excéntrica; por
+ello, las líneas de trabajo de la fuerza principal no van paralelas con el eje mayor, pero
+muestran arcos característicos cuyos apéndices apuntan hacia las epífisis. Existe una
+diferencia fundamental entre la dirección de
+la línea de trabajo de las fuerzas causadas
+por el crecimiento, que son estrictamente paralelas con el eje mayor del hueso, y las producidas por la carga normal, que revelan las
+ojivas características, La dirección en que
+se orientan los osteones es un fenómeno relacionado directamente con el proceso de crecimiento que se puede observar por el método de la hendidura, pero que no tiene una implicación funcional.
+
+ESTRUCTURA DE LA SUSTANCIA ESPONJOSA
+DE LOS HUESOS
+
+La distribución de la densidad relativa de la
+sustancia esponjosa, esto es, el número de celdas por unidad de área en la sección, determina sí la masa esponjosa muestra una estructura conveniente o no, es decir, si guarda
+relación con el principio general de la arquitectura esquelética de que la tensión máxima
+es obtenida con el mínimo uso de material.
+La dirección de las celdillas esponjosas en relación con la línea de trabajo de las fuerzas
+
+Biostática y biomecánica 69
+
+Fig. 5-26.
+
+Isocromatos en un modelo de fémur
+de mamífero.
+
+que operan revela si muestran un modelo trayectorial; o sea, si coinciden con las líneas de
+fuerza compresiva tensil. Ambos principios
+se demuestran claramente en la construcción
+de la extremidad proximal del fémur, La figura 5-27 indica la situación mecánica de un
+fémur de mamífero en un plano transverso
+sometido a una carga. El equilibrio requiere
+que la resultante, R.:, del peso, W, y las fuerzas, F, y F,, ejercidas por los músculos glúteo y aductor pasen a través del hipomoclion,
+h, de la articulación de la cadera. El vector,
+R:, puede ser transformado en un componente normal, H=Rs cosa, que produce una fuerza compresiva y un componente de esfuerzo,
+H=R, sena, que produce tensión de esfuerzo en la cabeza del fémur. El peso es transmitido por el margen superior del acetabulum
+hasta la cabeza del fémur, y esta carga tiene
+su valor máximo en el punto de la intersección de su línea de trabajo y el margen acetabular, De acuerdo con esto, puede verse
+que la mayor densidad de la sustancia esponjosa del hueso está en la zona particular
+de la superficie acetabular. La magnitud de
+la fuerza normal y de esfuerzo en el cuello
+del fémur varía según la sección que se pone
+en consideración; de ahí que se puedan encontrar valores diferentes de fuerza en las
+distintas secciones comprendidas entre la región del trocánter mayor, cuando se comparan con la de las partes más proximales del

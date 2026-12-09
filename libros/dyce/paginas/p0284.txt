@@ -1,0 +1,47 @@
+Capítulo 8 Sistema nervioso 269
+
+Figura 8-1. Un sistema simplificado receptor-efector. 1, Receptor
+cutáneo: 2, neurona aferente; 3, sinapsis; 4, neurona eferente; 5,
+músculo estriado (órgano efector).
+
+también conexiones neuromusculares. Un axón puede
+establecer conexiones sinápticas con los cuerpos, las dendritas o los axones de otras neuronas (variedades de
+sinapsis denominadas axosomáticas, axodendríticas y
+axoaxónicas). La mayoría de las neuronas establecen
+muchas sinapsis; algunas tienen muchos miles de sitios
+sinápticos, aunque no en relación con el mismo número
+de otras células. Las sinapsis tienen morfología variable,
+aunque siempre complicada; sólo se necesitará aquí una
+descripción elemental. Las células participantes no son
+ni continuas ni se encuentran en contacto directo, sino
+que siempre están separadas por un espacio sináptico
+muy reducido. Un impulso nervioso (potencial de
+acción) que llega a la porción presináptica de un axón no
+salta de una célula a otra, sino que impulsa la liberación
+de una sustancia transmisora química específica que se
+difunde a través del campo sináptico. Cuando esta sus-
+
+tancia llega a la membrana plasmática postsináptica (de
+la célula siguiente), produce uno de dos efectos: o despolariza la membrana, iniciando un nuevo impulso, que
+luego se propaga a lo largo de la célula postsináptica, o
+hiperpolariza la membrana, produciendo un bloqueo o
+efecto inhibitorio. La existencia de sinapsis tanto excitatorias como inhibitorias, a veces en la misma célula, proporciona un medio para que se dé una gran diversidad de
+respuestas. Se conocen muchas sustancias neurotransmisoras; entre las más comunes se incluyen acetilcolina,
+glutamato (excitatorio), GABA (inhibitorio), noradrenalina, serotonina y muchos neuropéptidos.
+
+Las neuronas están sustentadas por otras células
+especializadas. El tejido de soporte del cerebro y la
+médula espinal se conoce como neuroglia y comprende
+varios tipos de célula que no se diferenciarán aquí. Las
+células de neuroglia no sólo sustentan las neuronas sino
+también las ayudan en su nutrición y neurotransmisión;
+además, las células neurogliales proporcionan a algunas
+fibras nerviosas del cerebro y la médula espinal revestimientos que las aíslan de sus vecinas, evitando el escape de los impulsos que transportan. El material aislante (la mielina) da un color blanco a las fibras nerviosas
+vistas en su conjunto. Las fibras nerviosas dentro de
+troncos periféricos (fuera del encéfalo y la médula espinal) reciben aislamiento similar (de grosor muy variable) de otro tipo de célula de sostén, el neurolemocito(célula de Schwann; figura 8-3). Los troncos nerviosos periféricos están también protegidos, sustentados y
+
+3
+
+Figura 8-2. Neuronas multipolar (A), bipolar (B) y seudounipolar (C). 1, Lado receptor (dendritas); 2, cuerpo celular (pericarion); 3, lado efec-
+
+tor (axón).

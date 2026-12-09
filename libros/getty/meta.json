@@ -1,0 +1,20 @@
+{
+  "slug": "getty",
+  "paginas_ocr": 1418,
+  "offset_pdf_menos_impresa": 37,
+  "offsets_frecuentes": [
+    [
+      37,
+      351
+    ],
+    [
+      33,
+      138
+    ],
+    [
+      29,
+      87
+    ]
+  ],
+  "nota": "pagina_pdf = pagina_impresa + offset (puede variar en láminas/secciones sin numerar; ver pages.tsv)"
+}

@@ -1,0 +1,20 @@
+{
+  "slug": "dyce",
+  "paginas_ocr": 848,
+  "offset_pdf_menos_impresa": 15,
+  "offsets_frecuentes": [
+    [
+      15,
+      743
+    ],
+    [
+      13,
+      1
+    ],
+    [
+      64,
+      1
+    ]
+  ],
+  "nota": "pagina_pdf = pagina_impresa + offset (puede variar en láminas/secciones sin numerar; ver pages.tsv)"
+}

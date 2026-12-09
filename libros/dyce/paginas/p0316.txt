@@ -1,0 +1,73 @@
+Capítulo 8 Sistema nervioso 301
+
+medial antes de llegar a la corteza auditiva, que se
+localiza dentro del lóbulo temporal.
+
+Las fibras que emergen de los núcleos dorsal y coclear se unen al lemnisco lateral ipsilateral o contralateral y
+de ahí en adelante siguen el mismo curso que las que
+avanzan desde los núcleos cocleares ventrales.
+
+VÍAS MOTORAS SOMÁTICAS
+
+La actividad motora somática está regulada en dos niveles dentro del sistema nervioso central por grupos separados de células nerviosas adecuadamente llamadas neuronas motoras dorsales (inferiores) y ventrales (superiores).
+
+Las neuronas motoras inferiores se localizan dentro
+de la columna ventral de la sustancia gris de la médula
+espinal (figura 8-12/4) y dentro de los núcleos motores
+somáticos de los nervios craneanos que contienen componentes eferentes somáticos. Sus axones se dirigen,
+dentro de los nervios espinales y craneanos relevantes,
+hacia los músculos esqueléticos, en donde cada uno termina en un grupo de fibras musculares (figura 8-48); el
+tamaño del grupo varía con la precisión del desempeño
+requerido del músculo en particular (pág. 25). Las neuronas motoras inferiores proporcionan los ramos eferentes de reflejos simples, pero están dirigidas en la mayoría del resto de las circunstancias por neuronas motoras
+superiores.
+
+Las neuronas motoras dorsales (superiores) intervienen en reflejos más complicados e inician también
+movimientos voluntarios. Se localizan principalmente
+dentro del área motora del neopalio, pero igualmente en
+otras regiones del cerebro, incluidos la formación reticular y el núcleo rojo. Las áreas corticales asignadas a las
+neuronas que controlan los músculos de diferentes partes del cuerpo varían en extensión con la importancia y
+complejidad de los movimientos de esas partes en las
+actividades habituales de la especie; por tanto, la mano
+ocupa un área relativamente mucho mayor de la corteza
+cerebral humana que la asignada a todo el miembro en
+los ungulados. Las neuronas motoras dorsales (superio-
+
+Figura 8-48. Un arco reflejo miotáctico. La gravedad (flecha) estira el
+músculo extensor, estimulando su contracción por medio del arco
+reflejo. El músculo flexor es inhibido por una fibra colateral y una
+interneurona inhibidora.
+
+res) no se proyectan directamente sobre las fibras musculares, pero ejercen su control mediante excitación o
+inhibición de neuronas motoras ventrales (inferiores).
+
+Las conexiones de las neuronas motoras dorsales
+(superiores) con las ventrales (inferiores) siguen diversas
+vías que varían considerablemente entre las especies en su
+desarrollo relativo y los detalles de organización. La distinción primaria se hace entre los llamados sistemas piramidal
+y extrapiramidal, aunque los dos están coordinados y trabajan en estrecha colaboración. El sistema piramidal se dedica de manera primordial a la realización de movimientos
+finamente ajustados, mientras que el sistema extrapiramidal se utiliza en el control de movimientos más burdos, en
+particular en patrones locomotores estereotipados. Se
+deduce que el sistema piramidal debe estar mejor desarrollado en los primates que en las especies domésticas, una
+distinción que explica las diferentes consecuencias de las
+lesiones de la vía piramidal. Un daño grave a la vía piramidal produce parálisis completa y permanente de la musculatura voluntaria contralateral en el ser humano, mientras
+que los efectos en las especies domésticas están confinados
+principalmente a una alteración de las reacciones posturales contralaterales, en las que se logra una recuperación parcial después de unos cuantos días. Ambos sistemas piramidal y extrapiramidal están provistos de elaborados mecanismos de realimentación que les permiten la vigilancia y el
+ajuste continuos de la actividad motora.
+
+Sistema piramidal
+
+El sistema piramidal se origina de neuronas situadas dentro de diversas regiones del neopalio, particularmente el
+área motora primaria. Los axones de estas neuronas convergen hacia su salida del telencéfalo y forman una fracción importante de la cápsula interna; a su paso conservan la disposición ordenada punto por punto de la representación cortical. Continúan luego sobre la cara lateral
+del tálamo para ingresar en los pedúnculos cerebrales
+sobre la cara ventral del encéfalo (figura 8-33/9); después de atravesar la porción ventral del puente, reaparecen sobre la superficie como las pirámides de la médula
+oblongada (figura 8-19/17). Pueden distinguirse tres grupos de fibras dentro del sistema: las fibras córticoespinales, que continúan a través de la médula oblongada dentro de la médula espinal; las fibras córticonucleares, que
+se desprenden en niveles apropiados del tallo encefálico
+para alcanzar varios núcleos de nervios craneales contralaterales; y las fibras córticopontinas, que van a varios
+núcleos en el puente (figura 8-49/a,b,c).
+
+Algunas de las fibras corticoespinales se decusan
+dentro de la médula oblongada, mientras que las demás
+continúan directamente dentro de la médula espinal y se
+decusan sólo cuando se acercan a sus terminaciones. Las
+fibras con decusación medular forman un tracto corticoespinal lateral (o cruzado) dentro del funículo lateral; las
+que continúan sin cruzarse constituyen un tracto corticoespinal ventral (o directo) dentro del funículo ventral

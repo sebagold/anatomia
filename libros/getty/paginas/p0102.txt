@@ -1,0 +1,85 @@
+arcos pectorales y pélvicos. Además, su construcción muestra un alto grado de adaptabilidad a las variaciones de carga. El lomo de
+un caballo no se comba bajo el peso de un
+jinete, sino que más bien está curvado en dirección dorsal como resultado del aumento
+de tensión en las cuerdas ventrales. Se puede dar por seguro que cuando un cuadrúpedo se pone de pie sin esfuerzo, la elasticidad
+intrínseca de los discos intervertebrales y los
+ligamentos mantienen la columna vertebral
+en un estado de equilibrio inestable, de modo
+que sólo se requiere una pequeña actividad
+muscular o prácticamente nada para mantener esta postura. La ligera contracción muscular, que produce una fuerza que sobrepase
+esta elasticidad intrínseca, es suficiente para
+romper el equilibrio y producir la flexión o
+extensión del arco, Las fuerzas musculares
+que operan en la columna vertebral producen uno o más de los siguientes tipos de distorsión:
+
+1. Curvatura longitudinal en un plano vertical que tiende a flexionar o extender el
+dorso.
+
+2. Curvatura transversa en un plano horizontal que tiende a curvar el tronco a la derecha o a la izquierda.
+
+3. Torsión sobre un eje horizontal longitudinal que rota las vértebras adyacentes,
+
+4. Curvatura vertical.
+
+5. Curvatura transversa.
+
+6. Compresión o tensión longitudinal del
+esqueleto axial.
+
+Mientras que los puntos 4, 5 y 6 son más o
+menos pasivamente resistentes por las propiedades físicas del material afectado, en el
+caso de curvatura y torsión, la distorsión va
+contrarrestada por los ligamentos y controlada activamente por los músculos. El control
+muscular está afectado por los músculos
+intrínsecos (hipoaxial y epiaxial) y los extrínsecos.
+
+Este último caso, si el miembro pélvico
+ejerce una fuerza F, (fig. 5-30) contra la articulación de la cadera, que pasa ventralmente a una articulación intervertebral dada L,
+su momento tiene una curvatura relacionada
+con la suma de los momentos de todas las
+fuerzas que operan en la articulación. Si se
+aplica la ley de los momentos alrededor de
+L conduce a que (WXxa)=(F.Xxb), en la que
+F; es la tensión en la musculatura abdominal. Si los miembros posteriores ejercen una
+fuerza horizontal dirigida cranealmente, F,,
+
+Biostática y biomecánica 73
+
+Fig. 5-30. Equilibrio un una articulación
+intervertebral, L.
+
+La fuerza propulsiva, F,, y la fuerza ejercida por el músculo rectus abdominis, F,, ejercen momentos F.xc y F,xb
+que están contrarrestados por W xa.
+
+contra el acetábulo, su momento en L es
+(F,Xc) y la suma de los momentos en L es
+(WXxa)=(F,Xc)+(F.Xb). En consecuencia,
+por la contracción de los músculos retractores del miembro pélvico, el animal puede aliviar la tensión impuesta por el peso del cuerpo sobre su musculatura abdominal.
+
+Cuando los pies se extienden hacia delante
+desde el centro del cuerpo (fig. 5-31), la tensión de los músculos abdominales está aumentada de acuerdo con los momentos (F, X
+Xxb) y (F.Xc), del retractor del miembro
+torácico y los protectores del miembro pélvico. Como quiera que el grado de extensión
+del miembro está determinado parcialmente
+por la cantidad de fricción entre los pies y
+el suelo, hay una relación entre la reacción
+en los pies y la tensión impuesta sobre la musculatura del dorso. Esto queda ilustrado en
+la figura 5-32 donde R es la reacción en los
+pies compuesta por N (reacción normal) y S
+(fricción); Ru: es la resultante de R y W (peso
+
+,
+e
+7
+PAS N
+Pl
+
+Fig. 531. Las patas actúan como jabalcones
+inclinados.
+
+La fuerza sobre los los abdominales está d
+
+por los momentos, F,xc y F,Xxb, de los músculos retracto-
+
+res del miembro anterior y los protractores del miembro
+posterior,

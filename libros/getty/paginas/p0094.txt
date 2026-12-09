@@ -1,0 +1,60 @@
+Biostática y blomecánica 65
+
+Tabla 54. Momentos de flexión disminuidos por una inserción en forma de abanico
+
+Sección M,, (en kg cm)
+0 (72x0) 0
+1 (72x1) 72
+2 (72x2)-(24x0) 14,4
+3 (7,2x3)-(24x1)—(24x0) 192
+4 (72x4)-(2,4x2)-(24x1)-(24x0) 21,6
+5 (72xX5)—-24x3)—(24x2)—-24x1) —24x0) 21,6
+6 (7,2x6)—(2,4x4)—(24x3)—(2,4x2) —(24x1)-(24x0) 19,2
+7 (12x7)-(24x5)-(24x4)-(24x3) —(2,4x2)—(24x1) 14,4
+8 (7,2x8)-(24x6)—(2.4x5)-(2,4x4) —(2,4x3)—(2,4x?) 9,6
+9 (72x9)-24x7)-(24x06)-(24x5) —(24x4)—(2,4x3) 4,8
+10 (72x10)—(2,4x8)—(2,4x7)—(24x6) —(2,4x5)—(2,4x4) 0
+
+rial en A'C' se extiende y la de BD' se comprime. La línea, EF, representa la intersección con una capa de material que no se ha
+acortado ni extendido durante la curvatura;
+esta línea, que no sufre tensión ni fuerza longitudinal, se llama neutra. La estructura más
+moderada de una sección evidentemente será
+la que prácticamente representa la totalidad
+del material y alcance la intensidad máxima
+de fuerza. Por tanto, para resistir moderadamente el momento de curvatura que produ-
+
+ce la fuerza, gran parte del área de la sección
+deberá estar situada a una distancia máxima
+de la línea neutra, que es el caso de los huesos largos huecos.
+
+Hemos discutido los principios fundamentales mecánicos que gobiernan las características morfológicas de los huesos, ahora debemos detenernos en las articulaciones. Para
+detalles de la función, estructuras y desórdenes o alteraciones de las articulaciones sinoviales, véase Barnett y cols. (1961) y Roo-
+
+a
+
+mm - OTI.
+
+1
+i
+A
+
+Fig. 5-20
+En A) un hueso está bajo una carga central, N, y
+la fuerza viene dada por-— . En B) la carga tiene
+una excentricidad, u, y la fuerza resultante es la
+suma de las fuerzas inducidas por la carga, N
+y de la fuerza inducida por el acoplamiento N Xu
+(My)
+1
+N
+u=Mr; en este caso —= . Hay una fuerza
+
+cero en el lado derecho y el doble de intensidad
+en cl otro,
+
+. En C) la carga tiene una excentricidad
+My
+
+1.6
+
+inme

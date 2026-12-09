@@ -1,0 +1,69 @@
+56 General
+
+saltarse que la biomecánica tiene alguna sig
+nificación en la práctica veterinaria. Existe
+una «biomecánica intuitiva» que se ha desa.
+rrollado durante largos años de experiencia
+en el abajamiento y herrado correctores de
+los cascos de los caballos; este conocimiento empírico necesita una verificación experimental, Ha llegado a ser aparente y generalmente aceptado que muchos desórdenes y
+afecciones traumáticas y su terapéutica en el
+sistema locomotor tienen una base mecánica, de forma que el conocimiento básico de
+los procesos mecánicos del animal vivo es
+una gran ventaja para el estudiante y el veterinario. Por tanto, lo que sigue es un modo
+de introducir al estudiante en la biomecánica. (El lector encontrará frecuentemente referencias específicas a libros y trabajos para
+una información más detallada sobre distintas materias.)
+
+DIAGRAMAS Y VECTORES
+
+Una fuerza es cualquier causa que produce
+o tiende a producir un cambio en el estado
+existente de reposo de un cuerpo o de su
+movimiento uniforme en línea recta. Una
+fuerza está completamente especificada cuando concurren las siguientes particularidades:
+1) su magnitud (expresada en kilogramos
+[kg] o newtons [N] [1 kg=10 NJ); 2?) su
+punto de aplicación, y 3) su línea de actuación. Cualquier cantidad física para la cual
+se deba establecer una línea de acción con el
+fin de tener una especificación completa, se
+llama cantidad vectorial. Por tanto, una fuerza de 5 kg que actúe sobre un punto 0 en un
+cuerpo, a 45 grados de la horizontal, estará
+representado por una línea de cinco unidades en longitud donde una unidad representa
+
+Fig. 5-1
+
+Una fuerza F actúa en un punto 0 de un cuerpo a 45%
+del horizontal.
+
+Fig. 5-2
+
+Dos fuerzas iguales y opuestas, F, y F, mantienen
+el equilibrio en el punto 0 de un cuerpo,
+
+1 kg y una punta de flecha, como se indica
+en la figura 5-1.
+
+Un cuerpo está en equilibrio si las fuerzas que se aplican a él están perfectamente
+compensadas. Por tanto, si dos fuerzas opuestas iguales, F, y F,, se aplican al punto 0 de
+un cuerpo, ambas en la misma línea de fuerza se compensará entre sí y el cuerpo permanecerá en equilibrio (fig. 5-2). Para cada
+fuerza debe haber otra igual pero opuesta;
+«para cada acción hay una reacción» es una
+aseveración simple de esta norma. El término reacción se utiliza a menudo para distinguir la resistencia que ofrece un cuerpo a
+otro sobre el que se ha aplicado una fuerza.
+Un ejemplo de este término se encuentra en
+la reacción N, de la tierra al peso W, transmitido por las patas de un animal (fig. 5-3).
+
+La fuerza simple que puede sustituir un
+número dado o sistema de fuerzas sin alterar el efecto sobre el cuerpo se llama la
+resultante R, del sistema; de aquí que SF=R.
+
+Para encontrar la resultante R, de dos fuerzas que se interseccionen, F, y F, (fig. 5-4),
+confrontamos en la dirección que actúa F, OA
+a la misma escala y en la dirección en que
+
+Y
+w
+
+Fig. 5-3
+
+El peso W de un animal está contrarrestado
+por la reacción normal N.

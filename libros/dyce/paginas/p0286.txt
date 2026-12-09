@@ -1,0 +1,67 @@
+Capítulo 8 Sistema nervioso 271
+
+Figura 84. Reflejo patelar (rotuliano) monosináptico. El estímulo de
+estiramiento sobre el tendón (1) viaja vía la neurona aferente (2)
+hasta la médula espinal. Luego el impulso es transmitido a la neurona eferente (3), que estimula al músculo cuadríceps (4).
+
+ta centralmente un impulso, hacia el cerebro o la médula espinal; una sinapsis; el resto de la neurona eferente
+que transporta un impulso desde el centro a la periferia;
+y un efector, que puede ser un músculo, una glándula o
+una célula neurosecretora (figura 8-1). Esta secuencia
+constituye un arco reflejo primario, elemental o monosináptico.
+
+El arco reflejo monosináptico es en realidad una disposición muy rara, aunque proporciona la base de un
+ejemplo conocido, el reflejo patelar (rotuliano) o reflejo
+de extensión de la articulación femora-tibio- patelar
+(rodilla) (figura 8-4). Éste es un reflejo de estiramiento
+(miotáctico) que, como muchos lectores sabrán, puede
+ser provocado mediante un golpe apropiado sobre el
+ligamento patelar, la continuación tendinosa funcional
+del músculo cuadríceps femoral. El golpe distiende el
+músculo y de esta manera estimula los husos musculares
+y otros receptores dentro de su vientre y tendón; un
+impulso viaja a lo largo de fibras aferentes dentro del
+nervio femoral para alcanzar la médula espinal, en donde
+es proyectado sobre neuronas eferentes (motoras inferiores); los axones de estas neuronas responden dentro del
+nervio femoral, y el impulso es proyectado entonces
+sobre las fibras constitutivas del músculo, estimulando su
+contracción para efectuar la brusca extensión de la arti-
+
+*De hecho, los estímulos a ciertas neuronas pueden ser percibidos
+de varias maneras, dependiendo de su intensidad, duración y frecuencia de transferencia.
+
+Figura 8-5. Representación esquemática de un arco reflejo en la que
+se interpone una interneurona. 1, Receptor cutáneo; 2, neurona aferente; 3, sinapsis en la interneurona; 4, sinapsis en la neurona eferente; 5, músculo; 6, médula espinal.
+
+culación femorotibiopatelar.
+
+En la mayoría de los reflejos, una o más neuronas
+adicionales se interponen en la cadena entre las neuronas
+aferentes y eferentes (figura 8-5). Éstas se conocen adecuadamente como interneuronas, aunque existen varios
+sinónimos. El sistema puede ser descrito todavía como
+simple si sólo está implicada una cadena neuronal no
+ramificada. Sin embargo, la mayoría de los reflejos implican un sistema de circuitos más complicado, en el que
+neuronas adicionales son estimuladas (o inhibidas). La
+ramificación colateral permite el ejercicio de un control
+más refinado y posiblemente la intrusión de la actividad
+en la conciencia.
+
+Un buen ejemplo de respuesta integrada lo da el
+miembro locomotor de un animal de pie sometido a un
+pinchazo o a otro estímulo nocivo. El miembro es retirado por la acción coordinada de los músculos flexores de
+varias articulaciones; esos movimientos son facilitados
+por la relajación de los músculos extensores antagonistas
+y previamente activos. Las vías “arborizadas” que intervienen para asegurar esta respuesta se extienden a través
+de varios segmentos de la médula espinal con objeto de
+alcanzar y excitar (o inhibir) las neuronas eferentes que
+inervan los diversos músculos. Al mismo tiempo, el animal debe ajustarse a “la retirada” de uno de sus puntos de
+apoyo, redistribuyendo su peso sobre los otros miembros; las vías necesarias para este ajuste más amplio se
+extienden a través de considerables trechos de la médula espinal, algunas de las cuales cruzan al lado contralateral (figura 8-6).
+
+La coordinación de los cambios de modo que pueda
+mantenerse el equilibrio requiere de centros superiores
+en el encéfalo, a los cuales debe “ascender” el mensaje,
+además de la integración dentro de la médula espinal. No
+es probable que el proceso pase inadvertido; la corteza
+está implicada, y el animal evalúa la situación y considera si una respuesta más general, como la de huida o lucha
+contra el agresor, sería adecuada. Esta respuesta ponderada es muy distinta de la simple respuesta monosináptica

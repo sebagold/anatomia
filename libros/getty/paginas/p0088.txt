@@ -1,0 +1,75 @@
+Fig. 5-10
+
+El equilibrio de esta articulación en charnela requiere que
+la resultante R, del peso W de 8 y la fuerza muscular F,
+pase 3 través del hipomoclio H del sistema.
+
+que: F=(fXD) kg (1) en la que f significa la
+unidad de contractilidad, que se supone es
+de 10 kg por cm*.
+
+El cálculo es más complicado si se trata
+de un músculo pinado (fig. 5-11). La fuerza
+resultante, F, ejercida por un grupo de fibras
+puede ser la resultante de dos componentes;
+el componente que actúa a lo largo del tendón F, determinado por la fórmula: F.=fXF
+cosa kg (2) en la que a es el ángulo de pinación en el momento de ejercer la fuerza.
+
+Realizando el cálculo para cada grupo separado de fibras, la fuerza neta es: Fr:=Fuf
+cosa, + Fi, cosa...Fuf Cosa.. Para los músculos más pequeños se puede seguir otro método en el que comenzando por la consideración de que el peso W del músculo es el producto de la longitud de las fibras b, de la
+
+Biostática y biomecánica 59
+
+sección del mismo D, y el peso específico C,
+de aquí que:
+
+W=DXxbXC de tal forma que D= (3)
+
+W
+Cxb
+El peso específico C tiene que haber sido
+previamente calculado para el material considerado, teniendo en cuenta que:
+
+Ww
+= o 4
+e DXxb (a)
+El valor C=1 es una buena aproximación.
+Si sustituimos (3) en (1), obtenemos:
+
+F= fxW _ 10xW
+> EX > >»
+0, si expresamos la fórmula en unidades MKS,
+10* xgXxw
+=——— -N
+f bxC 6)
+
+en la que g es la constante de gravidez, W la
+masa en kilogramos, b la longitud de la fibra
+en metros y C el peso específico en kilogramos por metro cúbico.
+
+El trabajo, K, de un músculo es el producto de la fuerza muscular F (en Newton) y el
+recorrido del tendón, s (en metros); de aquí
+que:
+
+K=FxsJ -(6)
+
+Dado que las fuerzas cambian durante la
+contracción, el cálculo deberá basarse sobre
+un promedio o la relación debería ser integrada. Si el recorrido del tendón sobre la
+distancia AB se divide en un número infinito de pequeñas porciones, As, y la fuerza actúa en un ángulo, a, al tendón central (que es
+el caso de los músculos pinados), entonces:
+
+5
+K=lim F, As, cosa,= f Fceosads
+
+A
+As+>0
+
+Fig. 5-11
+La fuerza en el tendón central del músculo pinado es
+
+NN
+Z
+
+dada por F: para cada uno de los grupos de fibras,
+D sena es la proyección de la sección transversal fisiológica de las fibras 1 a 5 sobre el tendón central,

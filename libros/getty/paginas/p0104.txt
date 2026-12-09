@@ -1,0 +1,88 @@
+razón y pulmones, fijación craneal de los
+músculos del segundo nivel en la construcción del arco y cuerda, área de inserción de
+los músculos del hombro — conduce a anticipar una estructura compleja. En todos los
+mamiferos domésticos, la clavícula está reducida o ausente en su totalidad, de forma que
+el ensamblaje sinsarcótico del hombro y la
+pared torácica lateral sólo puede soportar las
+fuerzas tensiles, que concurren en la dirección de la resultante de las fuerzas ejercidas
+por los músculos principales, entre la escápula y el tronco. Las fuerzas dirigidas ventrodorsalmente —esto es, la reacción al
+peso — que actúan en la articulación escapulohumeral son contrarrestadas por la contracción conmesurada de los músculos serratos
+ventrales; las dentelladuras de su parte torácica se insertan en los cuerpos de las primeras siete, ocho o nueve costillas. Los componentes lateral (H) y vertical (N) de las
+fuerzas del serrato, F, tratan de curvar la
+costilla (fig. 5-33), que tiene un momento de
+resistencia contra el arqueamiento, T, que
+
+I —
+viene dado por TT en la que I significa
+
+el momento de inercia de la sección de la
+costilla a nivel de la inserción del serrato,
+y la distancia del eje neutro al perímetro.
+Una computación de T para las 18 costillas
+del caballo (Badoux, 1967) muestra un valor más alto para la sexta costilla y el más
+pequeño en la primera. El valor más bien alto
+encontrado para la primera costilla se puede
+explicar por la influencia ejercida por el escaleno, que actúa como un fijador craneal en
+la construcción del arco y cuerda. La inserción del serrato en la facies serrato de la escápula cae casi verticalmente por encima de
+la sexta costilla, lo cual implica que en la posición de estación el componente vertical de
+las fuerzas del serrato inducen a una mayor
+tensión de curvatura en aquella región; por
+tanto, T tiene un valor mayor en las costillas
+de aquel área. La distinción entre costillas
+verdaderas que se curvan con la carga y las
+más caudales, libremente móviles «respiratorias» o falsas costillas, está mantenida por su
+cualidad mecánica.
+
+ARQUITECTURA DE LOS CINTURONES
+Y MIEMBROS
+
+Las cargas de los cinturones y miembros se
+explican a través de los mecanismos de suspensión torácicos y pélvicos; el primero es
+
+Biostática y biomecánica 75
+
+Fig. 5-33. Mecanismo de suspensión del hombro
+en una sección transversal,
+
+La fuerza, F, del serrato puede ser descompuesta en com-
+
+nente horizontal (H) y vertical (N); ambos componentes
+inducen una al alrededor de una
+sección, xx de la costilla, sc, “escápula; fl, miembro anterior.
+
+una articulación sinsarcósica y la segunda, la
+iliosacral, es casi inmóvil.
+
+La distribución de la carga sobre los miembros está relacionada en primer lugar con la
+localización del centro de gravedad, que está
+determinado de la forma siguiente (fig. 5-34):
+Se sitúa al animal sobre una plataforma, AB,
+de longitud conveniente, digamos 3 m; W es
+el peso del animal que se determina previamente; w es el centro de gravedad; C el punto de intersección de la línea de trabajo de
+W y AB; vel peso indicado por la balanza.
+Obviamente, AC: AB=v:W; por tanto, AC=
+
+AB Xx
+sa AB=3 m; supongamos que v=
+
+6 kg y W=14 kg, entonces AC=1,28 m. De la
+misma forma, EC y CF se pueden medir; supongamos que EC sea 35 em y CF sea 45 cm.
+
+Xx W=7,875 kg
+
+La reacción en E=
+a+tb
+
+(56,25%) y en F= *- x W=6,125 kg
+a+tb
+
+(43,75 %).
+
+La localización del centro de gravedad tiene su sostén en el tipo de soporte. En la figura 5-35, A, B, C y D, se representan los
+puntos de contacto entre los pies y el suelo,
+en un animal cuadrúpedo, vistos desde arriba.
+Si el centro de gravedad (w) se localiza dentro
+del triángulo, ABE, el animal puede bien dejar su pata trasera derecha o izquierda levantadas, ya que en ambos casos el tronco
+está soportado por los pies, A, B y Co A, B
+y D, el centro de gravedad cae dentro de estos
+triángulos en ambos casos. Si el centro de gra-

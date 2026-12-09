@@ -1,0 +1,15 @@
+getty: p100 — 50 figuras
+getty: p200 — 107 figuras
+getty: p300 — 127 figuras
+getty: p400 — 245 figuras
+getty: p500 — 306 figuras
+getty: p600 — 386 figuras
+getty: p700 — 461 figuras
+getty: p800 — 517 figuras
+getty: p900 — 615 figuras
+getty: p1000 — 666 figuras
+getty: p1100 — 770 figuras
+getty: p1200 — 823 figuras
+getty: p1300 — 876 figuras
+getty: p1400 — 912 figuras
+getty: 912 figuras (0 sin leyenda detectada)

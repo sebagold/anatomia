@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anatomía II · Estudio</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230f766e'/%3E%3Ctext x='32' y='43' font-size='30' text-anchor='middle' fill='white' font-family='Georgia,serif' font-weight='700'%3EA%3C/text%3E%3C/svg%3E">
+<script>
+  // tema antes de pintar (evita parpadeo)
+  try {
+    var s = JSON.parse(localStorage.getItem('anat2:v1') || '{}');
+    var t = s.theme || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+    document.documentElement.dataset.theme = t;
+    if (s.fs) document.documentElement.style.setProperty('--fs', s.fs + 'px');
+  } catch (e) {}
+</script>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div id="progress-bar"></div>
+<aside id="sidebar"></aside>
+<div id="scrim"></div>
+<div id="main">
+  <header id="topbar">
+    <button class="icon-btn only-mobile" id="btn-menu" aria-label="Menú"></button>
+    <button id="btn-search"><span class="ico"></span><span class="ph">Buscar en todos los temas…</span><kbd>Ctrl K</kbd></button>
+    <div class="top-actions">
+      <button class="icon-btn" id="btn-font-dn" title="Texto más chico">A−</button>
+      <button class="icon-btn" id="btn-font-up" title="Texto más grande">A+</button>
+      <button class="icon-btn" id="btn-theme" title="Claro / oscuro"></button>
+    </div>
+  </header>
+  <main id="view"></main>
+</div>
+<div id="overlay-root"></div>
+<noscript>Esta app necesita JavaScript.</noscript>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

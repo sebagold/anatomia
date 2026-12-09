@@ -1,0 +1,89 @@
+62 General
+
+y=a la distancia (2 cm) entre el eje central
+de la columna y el perímetro I es el momento de inercia, definido como la integral
+de la zona de cada uno de los infinitos elementos de la sección multiplicado por el
+cuadrado de la distancia al centroide. En el
+caso de una sección circular sólida,
+
+I=nr'= X3,14X2*=12,56 cm*.
+
+En la figura 5-15, el modelo tiene una articulación de cadera y rodilla y dos ligamentos, £, y t,. El primero representa el del músculo femoris rectus y el último el de la parte monoarticular del bíceps femoris. El equilibrio en la rodilla requiere que la suma de
+los momentos alrededor de h, sea cero; de
+aquí que 100X12=4X1,, de lo que 1, es
+300 kg; la fuerza en £, se calcula aplicando
+el mismo principio en h,: 1, X4=t,X10; de
+aquí que 1,=120 kg. La resultante r de W, ?,
+y 1, es 475 kg, pasan a través de h, y concurren con el eje central del fémur, La fuerza
+compresiva es — =37,81 kg/cm. La fuer-
+
+za de nivel de A, h, y B está computada de
+acuerdo con el método descrito en el primer
+modelo.
+
+La comparación de los resultados de los
+cálculos revela un aspecto muy importante de la función de un músculo: decrece la
+intensidad de fuerza debido a su acción como
+«ligamento». En este caso, la tensión del fémur aumenta de 86,6 a 475 kg, pero el momento de curvatura en A decrece de 632,52
+a 463 kg/cm y la fuerza de 106,09 a 104,4 kg
+por cm*; en h, la disminución es aún más
+obvia; la fuerza disminuye de 172,2 a 30,7 kg
+por em*,
+
+El efecto estático de los músculos es muy
+demostrativo. El concepto funcional de un
+músculo se identifica a menudo con un tipo
+más o menos definido de movimiento, pero
+se ha demostrado ahora que los músculos no
+sólo inducen movimiento, sino que (como
+consecuencia de su lugar de origen e inserción) también regulan la intensidad de la
+fuerza en los huesos.
+
+El número de músculos que pasan una articulación también tiene una influencia grande sobre el momento de curvatura y fuerza
+en los huesos, como puede deducirse de la siguiente computación: En la figura 5-16 se
+describe un modelo de la articulación del
+codo, y el ligamento tí, representa el flexor
+del codo, esto es, el músculo braquial. El antebrazo mantiene un peso, W, de 3 kg y está
+
+——
+E
+
+=—
+
+Ek
+e
+-
+5
+
+1.35
+
+Ly 5 10
+
+Fig. 5-16. Equilibrio del brazo inferior C,
+en la articulación, kh, por una fuerza N.
+
+El diagrama de los momentos de curvatura muestra un
+máximo de 7,35 kg cm en la sección 3.
+
+dividido en 10 segmentos, cada uno con un
+peso de 0,3 kg. La magnitud del componente rectangular, N, de la fuerza e, y aplicando
+las leyes de momentos cerca de h: 3X5=NX
+x3, de forma N,=5 kg. Dado que el equilibrio requiere que la suma de las fuerzas ascendentes se igualen con las fuerzas d:scendentes, la reacción (S) en la articulación del
+codo es 5—3=2 kg. El cálculo del momento
+
+Tabla 5-1. Momentos de flexión de la articulación
+del codo
+Sección M, (en kg cm)
+
+0 (2x0) 0
+
+1 (2x1)+(0,3x0,5) 2,15
+2 (2x2)+(0,6x1) 4,60
+3 (2x3)+(0,99x1,5)-(5x0) 7,35
+4 (2x49)+(12x2)-(5x1) 5,40
+5 (2xX5)+(1,5x2,5)—(5x2) 3,75
+6 (2x6)+(1,8x3)—(5x3) 2,40
+7 (2x7)+(2,1x3,5)—-(5x4) 1,35
+8 (2x8)+(2,4x4)-(5x5) 0,60
+9 (2x9)+(2,7x4,5)—(5x6) 0,15
+10 2x10)+(3x5)-(5x7) 0

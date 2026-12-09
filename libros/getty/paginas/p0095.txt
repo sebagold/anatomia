@@ -1,0 +1,78 @@
+66 General
+
+Fig. 5-21. Un hueso largo bajo una carga oblicua N.
+
+La intensificación de la deposición del hueso, D, en la zona
+epifisaria, EC, conduce a una unión típica del eje longitu-
+
+del hueso; la zona epifisaria está orientaa en ángulos rectos a la carga.
+
+dinal del cue
+
+ney (1969) para considerar los aspectos veterinarios.
+
+La tensión ejercida sobre los huesos por
+el peso y la contracción muscular es transmitida de un hueso a otro a través de áreas de
+contacto, que se localizan en las superficies
+articulares. Estas superficies están cubiertas con un cartílago articular y lubricadas por
+el líquido sinovial, Tanto los cartílagos como
+el fluido han sido objeto de numerosas investigaciones con respecto a sus propiedades físicas. (Una revisión muy bien documentada
+es la aportada por Wright en 1969.) El alcance de este capítulo nos permite tocar sólo algunos principios biomecánicos que gobier-
+
+PT
+
+E
+— -.
+
+8 o
+
+Fig. 5-22
+
+El cuadrángulo ABCD de la ua superior se ha trans
+
+formado por curvatura AB'CD en la figura inferior. El
+
+material en 4”, C* se ha extendido mientras que en B', D' se
+
+ha comprimido. La línea neutra en EF no ha sufrido acor.
+ni alargami
+
+nan la transmisión de las fuerzas en las arti.
+culaciones.
+
+Cuando una fuerza, F, se aplica perpendicularmente a una superficie (fig. 5-23 A) solamente existe una reacción vertical, N. Cuando
+la fuerza actúa sobre un ángulo, a, hay un
+componente, H=F cosa; la reacción, S, de
+la superficie sobre esta fuerza se llama resistencia friccional o fricción (fig. 5-23 B). La
+proposición a la que S se adiciona a la reacción vertical, N, varía con el material y se denomina coeficiente de fricción, f. La fricción,
+S, viene dada por S=fXN, en la que N es la
+reacción normal sobre el componente perpendicular de la fuerza. En las articulaciones sinoviales normales, f es muy pequeño (0,008).
+Supongamos que la fuerza, F, sea de 200 kg;
+la fricción, S, es entonces 200 xX0,008=1,6 kg.
+Y como f=a tg y y, en la que Y es el ángulo
+entre la vertical y la resultante, R, de S y N,
+Y solamente tiene 30. Desde el punto de vista
+tridimensional, esto significa que, con el fin
+de evitar las fuerzas de curvatura entre las
+superficies articulares, la inclinación límite
+de la línea de acción de la fuerza hacia la vertical está determinada por un cono con un ángulo superior de 1 grado: Si la inclinación de
+la fuerza es mayor, las superficies articulares
+tienden a deslizarse una sobre la otra, con lo
+que ocasionalmente puede conducir a roturas de los tejidos circundantes. La dislocación de los componentes de la articulación
+pueden ser evitados mediante fuertes ligamentos (colaterales) (fig. 5-23 C), cápsulas articulares o eminencias condilares centrales
+(fig. 5-23 D), como las de los verticilos de metacarpianos y metatarsianos.
+
+Un segundo factor de importancia mecánica es la posición de la carga con relación al
+eje momentáneo de rotación. (La intersección
+de este eje con la sección sagital se denomina
+hipomoclion.) Si los posibles movimientos de
+una articulación comprimen tanto la rotación
+como la traslación y si las superficies articulares se apartan un poco de una curva geométrica y simétrica, la posición del hipomoclion será diferente para cada una de las infinitas porciones de la articulación. Desde
+el punto de vista de la curvatura, las superficies articulares ideales son las que tienen
+forma semiesférica, las inferiores en número
+de ejes momentáneos de rotación; el límite
+(teórico) es que el hipomoclion coincida con
+el punto medio de la sección semicircular, En
+cualquier caso, el equilibrio requiere que la
+resultante de todas las fuerzas que operan
+pasen a través del centro momentáneo de ro-

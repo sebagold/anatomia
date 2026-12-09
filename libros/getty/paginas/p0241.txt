@@ -1,0 +1,52 @@
+210 General
+
+Fig. 131. Diagrama esquemático de una neurona
+(célula y sus ramificaciones).
+
+1, dendritas (aferentes-sensoriales); 2, núcleo; 3, cuerpos de
+Nissl; 4, neurofibrillas; 5, cilindroeje; 6, vaína de mielina;
+7, núcleos de neurolema (células de Schwann); 8, colateral;
+9, núcleos de neurolema; 10, cilindroeje con neurofibrillas;
+11, neurolema; 12, ístmos nodulares (nódulos de Ranvier);
+13, incisión de mielina (incisuras de Schmidt-Lanterman);
+14, vaina de mielina (reticular); /5, ramas terminales (efcrente-motora); 16, placa terminal. (De Getty, 1953.)
+
+espinal, serán descritas con detalle en sec.
+ciones posteriores. |
+
+LA NEURONA
+
+La neurona está compuesta de un cuerpo
+celular con sus ramificaciones, dendritas
+axones (fig. 13-1). Las ramificaciones de las
+neuronas que conducen los impulsos a par.
+tir del cuerpo celular se denominan axones q
+axocilindros. La neurona normalmente tiene
+un solo axón, que emerge del cuerpo celular
+del lado opuesto del que entran las dendritas
+principales. Estas son ramificaciones que
+conducen impulsos hacia el cuerpo celular,
+La mayor parte de las neuronas tienen muchas dendritas y, por tanto, se clasifican como
+células multipolares. Las neuronas del cere.
+bro, de la medula y los ganglios autónomos
+son multipolares. Las neuronas del ganglio
+espinal y el ganglio de ciertos nervios craneales son unipolares, esto es, solamente tienen una ramificación. Estas ramificaciones
+se dividen en dos ramas, una que conduce
+los impulsos de las terminaciones sensoriales hacia el cuerpo celular y otra que conduce estos impulsos al cerebro o medula espinal. Los ganglios del oído interno, de la
+retina del ojo y de la membrana mucosa olfatoria, poseen neuronas que tienen dos ramificaciones y se clasifican como bipolares,
+Una ramificación conduce hacia el cuerpo
+celular y la otra lejos de éste.
+
+El cuerpo celular de una neurona tiene forma variable, normalmente contiene un núcleo y un nucleolo central con citoplasma,
+caracterizado por la presencia de gránulos
+fáciles de teñir, sustancia cromófila o cuerpos de Nissl (para detalles más precisos sobre el cuerpo celular, el lector debe consul
+tar un tratado de histología). El término
+«neurofibra» se utiliza a menudo para incluir
+un axón y sus distintas capas. Una fibra nerviosa mielínica presenta un recubrimiento de
+mielina, mientras que las fibras no mielínicas
+carecen de esta capa. La sustancia gris del
+sistema nervioso central contiene cuerpos celulares y fibras, que la mayor parte de las veces son amielínicas, Sin embargo, la sustancia
+blanca contiene un gran número de fibras
+mielínicas y unas pocas células nerviosas. Si
+se destruye un axón y el cuerpo celular permanece intacto es posible que la fibra nerviosa sobreviva. Sin embargo, es variable el re:
+torno de la función completa, según sea la extensión de la lesión realizada. Si la neurona

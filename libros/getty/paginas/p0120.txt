@@ -1,0 +1,66 @@
+y tetrahedro — conduce a la aparición de «espacios muertos» entre las zonas de contacto
+marginales de ambos componentes que contienen los senos paranasales. Es un hecho
+evidente que el seno maxilar, el receso maxilar y el seno frontal y sus anexos se encuentran exactamente en aquellas zonas. Lo
+mismo se aplica al complejo de senos esfenoidales y sus sacos aéreos que están situados en la región transicional entre el cráneo
+facial y el neurocraneum basal. Ha habido
+mil ochocientos años de controversia respecto a la interpretación de la función de los senos paranasales (Blanton y Biggs, 1969), pero
+en nuestra opinión, mediante las investigaciones de anatomía comparada (v. Hofer,
+1965), tenemos el concepto de que las cavidades de los senos son poco funcionales; sin
+embargo, sus paredes son importantes, ya que
+básicamente conectan componentes incongruentes y suavizan los contorno de las áreas
+transicionales, mientras que también transmiten fuerzas — masticatorias principalmente — desde una parte funcional a otra.
+
+Aparato masticador
+
+La disposición general para el análisis del
+mecanismo de la masticación es considerar
+a la mandíbula como un tirante unido a la
+articulación temporomandibular, y libre de
+moverse en un plano sagital (carnívoros) u
+horizontal (herbívoros). Cuando un animal
+obtiene el alimento entre los dientes, el sistema cambia, de forma que la mandíbula
+puede ser considerada como un tirante sostenido por la reacción de los molares superiores en el lado rostral, y por el de la fosa
+mandibular en el lado caudal, la mandíbula
+inferior se mantiene en esa posición mediante los músculos masticadores. Desde el punto de vista funcional, los músculos masticadores, en el sentido más amplio de la palabra, son todos aquellos que se originan o insertan en la mandíbula, ya que en ellos también se incluye la musculatura facial. Sin embargo, los temporales, masetéricos, los pterigoideos externo e interno son predominantemente productores de fuerzas masticatorias y los otros pueden ser obviados,
+
+En un estado dado de equilibrio, las fuerzas resultantes deben de pasar a través del
+hipomoclion de la articulación temporomandibular. Estas fuerzas son: 1) el peso de la
+mandíbula y las partes carnosas unidas a
+ella (en comparación con las fuerzas mencionadas como punto); 2) el peso es tan peque-
+
+Biostática y biomecánica 91
+
+y 1
+
+Fig. 5-52. Oclusión dental en la sección transversa.
+
+El elemento inferior, L, ejerce una fuerza, F, que actúa
+sobre el elemento superior, U; la reacción es N.
+
+ño que puede no ser considerado sin que se
+cometa ninguna falta en los cálculos mecánicos; 3) la reacción de los elementos de la
+dentición superior sobre los de la inferior,
+que es una reacción influenciada por 4) la
+fuerza ejercida por los músculos masticatorios. Para un análisis específico de los músculos masticadores, consúltese el excelente estudio de Schumacher (1961).
+
+El esquema funcional descrito nos facilita
+poder explicarnos varias características morfológicas del aparato masticador. Permitasenos dar por sentado que en una sección
+transversa, tanto las superficies oclusales de
+los dientes superiores como la de los inferiores, están paralelas entre sí (fig. 5-52). La fuerza vertical, F, ejercida por el elemento inferior reacciona contra la resistencia N de su
+antagonista superior. Como la fuerza está en
+ángulo recto a la superficie oclusal, no hay
+un componente lateral; por tanto, la región
+entre «y» y «7», materialmente representada
+por el paladar duro, no está sujeta a encorvamiento. En efecto, esta situación es hipotética, ya que las superficies oclusales se inclinan o forman el plano medio. (La situación
+de los herbívoros se detalla en la figura 5-53.)
+La fuerza masticatoria, F, actúa en ángulo
+recto con la superficie oclusal y puede ser
+
+Fig. 5-53. Situación oclusal en los herbívoros,
+
+La presión masticatoria, F, se puede resolver en los com-
+
+ponentes F, y F,; F, tiene un momento F,xa acerca de yz
+
+que trata de curvar a yz en dirección ventral (convexidad
+ventral).

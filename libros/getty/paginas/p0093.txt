@@ -1,0 +1,80 @@
+64 General
+
+288
+ATT
+o 5 10
+
+Fig. 5-18. Un hueso largo, C, sometido a una fuerza,
+F, que se inserta en el punto 4,
+
+El diagrama presenta los momentos de curvatura que tiene
+un límite superior de 28,8 kg cm en la sección 4.
+
+cho y el doble del promedio de intensidad en
+el lado izquierdo de la sección. Aparentemente, ésta es la condición límite en la que
+N My
+
+="
+sólida con radio r, a=nr? e I=% xr, mientras que y=r7; de aquí que:
+
+. En el caso de una sección circular
+
+N NXuxr
+zx Uanr
+
+de tal forma que u=% r. La parte central de
+la sección con radio 4=% r es el núcleo de
+la sección; si la carga se aplica dentro de
+este núcleo, hay sólo fuerza compresiva en la
+sección; si la carga actúa por detras % r (caso
+
+Tabla 5-3. Momentos de flexión disminuidos
+por una inserción en forma de abanico
+
+Sección M, (en kg cm)
+0 (7,2x0) 0
+1 (72x1) 72
+2 (7,2x2) 14,4
+3 (7,2x3) 21,6
+4 (72x9)-002x0) 28,8
+5 (7,2x5)-(12x1) 24
+6 (7,2x6)-(12x?) 19,2
+7 (72x7)—-(12x3) 14,4
+8 (7,2x8)-(12x4) 9,6
+9 (7,2x9)—(12x5) 4,8
+10 (7,2x10)-(12x6) 0
+
+21.65
+21
+o 5 10
+
+Fig. 5-19. Un hueso largo, C, sometido a una fuerza,
+F, ejercida por un músculo en forma de abanico,
+
+El diagrama de los momentos de curvatura está ligeramente
+curvado y tiene un máximo de 21,6 kg cm.
+
+B), hay una fuerza tensora (—) en el lado izquierdo y una fuerza compresiva (+) en el
+lado derecho de la sección.
+
+Está bien establecido el hecho de que el
+aumento de fuerza en el cartílago epifisial
+conduce, dentro de ciertos límites, a una intensificación de la formación ósea en el lado
+de intensidad máxima de fuerza. Este mecanismo representa un importante papel en el
+desplazamiento del eje central de un hueso,
+o de una parte de él, cerca de la línea de acción de la carga; el resultado de este proceso se ilustra en la figura 5-21; el crecimiento
+diferencial conduce al retorcimiento característico en el eje central de los extremos proximal y distal de los huesos largos.
+
+El mecanismo discutido anteriormente
+— disminución de los momentos de curvatura y fuerzas, mediante actividad muscular
+adaptada y crecimiento diferencial — reduce el efecto de la deformación y se acopla
+el máximo posible, pero el análisis biostático
+del esqueleto revela que la mayoría de los
+huesos largos tienen una moderada tendencia
+a la curvatura. Se puede demostrar fácilmente que una construcción hueca proporciona
+la estructura más económica en este caso.
+Consideremos cualquiera de las dos secciones
+transversas, AB y CD (fig. 5-22), de una barra
+sólida, muy juntas una a la otra, Después de
+la curvatura, como se muestra en A'B' y CD”,
+no se encuentran paralelas, la capa de mate-

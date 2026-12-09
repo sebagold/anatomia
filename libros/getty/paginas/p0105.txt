@@ -1,0 +1,61 @@
+76 General
+
+Fig. 5-34. Determinación de la localización del centro de gravedad, w.
+(Para más detalles véase el texto.)
+
+vedad está dentro del triángulo CDE, el animal puede levantar el miembro anterior izquierdo derecho, ya que en ambos casos el
+centro de gravedad está localizado dentro del
+triángulo BCD o ACD; esto explica el que en
+un caballo puede retirarse un miembro posterior de sostén sin que pierda su posición estable, mientras que si se retira un miembro
+
+Fig. 5-35
+
+En la figura de la izquierda el centro de gravedad, w, está
+
+dentro del triángulo ABE y el animal puede levantar cual-
+
+quiera de los miembros C o D. En la de la derecha el cen-
+
+tro de gravedad, w, está dentro del triángulo CDE y el
+animal puede Jevantar bien A o B.
+
+anterior se precisa que el eje del centro de
+gravedad se sitúe hacia los cuartos traseros.
+La situación cambia fundamentalmente cuando el animal empieza a moverse (fig. 5-36). En
+la posición estática, la distribución de W entre miembros anteriores y posteriores viene
+
+b a
+dada por W —
+P Ce y w [=r5)» donde a y
+
+b representan la distancia desde el centro de
+gravedad al hombro y cadera respectivamente
+(fig. 5-36). Si los músculos retractores del
+miembro pélvico ejercen una fuerza dirigida
+caudalmente, F, hay una fuerza friccional y
+opuesta, S, que tiene un momento, + (SX=h),
+alrededor de la cadera y el hombro, donde h
+=altura entre el suelo, el hombro y cadera,
+El equilibrio requiere que actúe una fuerza,
+X, en el hhmbro; su momento alrededor de la
+cadera es —Xx (a+b) que debe ser igual a
+
++(Sxh); de aquí que X= md
+a+b
+
+. La reac-
+
+b
+ción neta en el hombro es, por tanto, W Pe
+Sxh
+
+a+tb
+a la cadera, lo cual conduce a la reacción
+a axb
+Ww
+
+a+b * a+b
+
+. La misma consideración se aplica
+
+. Por lo antedicho se deduce

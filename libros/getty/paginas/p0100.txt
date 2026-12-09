@@ -1,0 +1,71 @@
+RELACION ENTRE MORFOGENIA
+Y BIOMECANICA
+
+La morfogenia causal, esto es, la relación
+entre el tipo de fuerza y el desarrollo de varias clases de tejidos de soporte, es un tema
+muy debatido. Las teorías más antiguas postularon que los tejidos de sostén estaban específicamente desarrollados a la fuerza, la
+fuerza tensil induciría la formación de tejido
+conectivo, mientras que la compresiva o, alternativamente, la compresiva y la tensil serían las encargadas de desarrollar el hueso;
+finalmente, la tensión de torsión promovería
+la formación del cartílago. Pauwels (1965) se
+pregunta si una célula mesenquimal indiferenciada es capaz de distinguir entre los distintos tipos de fuerza inicial. Como resultado de todos los tipos de fuerza, la célula se
+deformaría, de la misma forma se comprimiría en una dirección y se extendería perpendicularmente en la otra. Las micelas proteicas de la sustancia mesenquimatosa intercelular se ajustarían paralelamente con la dirección de la extensión principal, y así se formaría el material básico de la fibra colágena.
+Estas fibras evitarían posteriores deformaciones del cuerpo celular y formarían un armazón protector contra las agresiones mecánicas. Si la dirección de extensión permanece
+inalterada, el tejido óseo puede ser depositado en el colágeno, como se ha demostrado en
+los tendones largos del pie de varias especies
+de aves. En circunstancias definidas, sin embargo, la célula mesenquimatosa es capaz de
+sostener una tensión mecánica intensiva, esto
+es, el caso de una presión hidrostática pura,
+que puede ser la causante de una proliferación intensiva de células dentro del armazón protector de la fibra colágena. Pauwels
+sugiere que las células mesenquimatosas responderían a la presión hidrostática con la
+formación de sustancia cartilaginosa, y entonces el volumen celular estaría aumentado,
+y, finalmente, el proceso resultante sería la
+osificación endocondral.
+
+La evidencia de esta teoría la encontramos,
+por ejemplo, en la estructura del callo, subsiguiente a una fractura, que revela las estructuras diferentes en lados opuestos: hay una
+sustancia colágena en el lado donde ocurre la
+fuerza tensora y material cartilaginoso en el
+lado de la fuerza compresiva. El nuevo elemento en esta concepción es que hay dos principios separados que pueden inducir la formación de los tejidos primarios de sustentación: 1) Una alteración de la forma combina-
+
+Biostática y biomecánica n
+
+da con una extensión lineal de la célula mesenquimatosa, resultante de la formación de
+un armazón protector de fibras colágenas, y
+2) una elevación de la presión interna (presión hidrostática) sin cambio de forma que
+induce a la formación de la sustancia cartilaginosa. Ambos tipos de tejidos de sostén
+pueden osificarse en condiciones de absoluto
+reposo mecánico.
+
+MECANICA DEL CUERPO
+DE LOS MAMIFEROS
+
+ARQUITECTURA DEL TRONCO
+Eje corporal
+
+El eje corporal de los vertebrados está formado de varios tejidos (óseo, cartilaginoso,
+conectivo) con una amplia variedad de características físicas. El margen de variación es
+más reducido a medida que vamos descendiendo en la escala filogenética. Esto es así
+porque la mayoría de los vertebrados inferiores son acuáticos, de forma que la construcción homogénea de su aparato locomotor está
+directamente relacionada con las propiedades
+físicas del hábitat: el cuerpo se encuentra sometido a una fuerza ascendente igual al peso
+del agua que desplaza.
+
+En los vertebrados superiores terrestres, la
+situación mecánica está alterada; el eje corporal depende del peso del cuerpo (gravitación), mientras que también debe transmitir
+un poder locomotor a los miembros pélvicos.
+En los vertebrados terrestres, por tanto, la
+construcción del eje corpóreo es la personificación de un compromiso entre las direcciones vectoriales de la gravitación y las fuerzas
+de propulsión; debe ser capaz de resistir las
+cargas deformantes, así como absorber los
+impactos en la dirección de las líneas de trabajo de la resultante de todas las fuerzas propulsoras.
+
+Los primeros autores que se ocuparon del
+tema (Slijper, 1946; Kummer, 1959) compararon la construcción del eje corpóreo con el de
+distintos tipos de puentes, pero ninguno de
+éstos tuvo ideas especulativas que se relacionaran con un examen mecánico.
+
+El punto de vista moderno está representado por la «teoría del arco y las flechas», la
+cual indica que «el eje corporal está formado
+por una serie de elementos rígidos (vértebras)
+que, junto con los discos intervertebrales, forman un arco de curvatura variable». La curva-

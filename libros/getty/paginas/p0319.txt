@@ -1,0 +1,33 @@
+Clase:
+
+Subclase:
+
+Infraclase:
+
+Orden:
+
+Suborden:
+
+Familia:
+
+Subfamilia:
+
+Género:
+
+Especie:
+
+Mammalia
+
+Thería
+
+Eutheria (mamíferos placentarios)
+Perissodactyla (ungulados impares)
+Hippomorpha
+
+Equidae
+
+Equinae
+
+Equus
+
+Caballus

@@ -1,0 +1,81 @@
+285
+
+o , 10
+Fig. 5-17. Equilibrio del brazo inferior, C,
+
+en la articulación, A, por dos fuerzas, N, y N,.
+
+El diagrama de los momentos de curvatura muestra un
+máximo de 2,85 kg cm en la sección 3.
+
+de curvatura, M:, alrededor de la sección 1
+a 10 inclusive puede encontrarse en la tabla 5-1. Aparentemente, la más alta es de
+7,35 kg cm en la sección 3.
+
+En la figura 5-17, un segundo ligamento,
+!,, representa el músculo extensor carporradial, que se adiciona a este modelo. Los componentes perpendiculares, N, y N,, de las
+fuerzas en los ligamentos son 2 y 1,5 kg, respectivamente, de modo que la reacción (S)
+en la articulación es 3,5—3=0,5 kg. Los momentos de flexión se encuentran en la tabla 5-2. Los momentos de flexión en las secciones 1 a 5 inclusive son menores en el anterior modelo; aparentemente, la concurrencia de dos músculos que pasen por la misma
+articulación disminuye la tendencia a la curvatura en los huesos a los que ellos están
+unidos.
+
+Los momentos de flexión pueden también
+estar disminuidos por la inserción en forma
+de abanico de los músculos al hueso. En la
+figura 5-18, un músculo ejerce un tiro, F, de
+12 kg sobre un hueso. El equilibrio requiere
+que la reacción en A sea 7,2 y en B de 4,8 kg.
+
+Biostática y biomecánica 63
+
+Los momentos de flexión en las distintas secciones se encuentran en la tabla 5-3.
+
+En la figura 5-19, el músculo tiene una inserción en forma de abanico y el tiro neto
+de 12 kg se subdivide en 5 tiros de 2,4 kg
+cada uno. Los correspondientes momentos de
+flexión se encuentran en la tabla 5-4. Esto
+demuestra el efecto templador de la dispersión de sujeción sobre una gran área de la
+superficie ósea.
+
+Hemos visto que la distribución más favorable de fuerza se realizará cuando el hueso
+está sometido a una carga axial y cuando la
+fuerza se distribuya sobre una zona lo más
+extensa posible. Esto puede ser ejercido por
+la acción de los músculos, aunque también
+por una alteración de la curvatura del eje
+del hueso. Puede surgir como una intensificación en un lado de la deposición ósea en
+zonas epifisiales, con lo que resulta una diferenciación del crecimiento en la longitud; el
+mecanismo está directamente relacionado
+con la distribución de la fuerza en el cartilago epifisial. La figura 5-20 indica la relación
+entre la posición de la carga y la distribución de fuerza en una sección. En el caso de
+una carga axial, N (A), la fuerza compresiva
+se distribuye eventualmente sobre la sección
+
+0=kg/enr. En B, la carga es excéntrica
+
+y la fuerza surge de:
+
+” N Mey
+EAT
+
+en la que M+=N Xu. La suma de fuerzas en
+este último caso muestra que hay una fuerza
+compresiva en el lado derecho y una fuerza
+tensora en el izquierdo de la sección. En el
+caso C hay una fuerza cero en el lado dere-
+
+Tabla 5-2. Momentos de flexión de la articulación del
+
+codo con dos músculos que p por la mi articulación
+Sección M,, (en kg cm)
+0 (0,5x4) 0
+1 (0,5x1)+(0,3x0,5) 0,65
+2 (0,5x2)+(0,6x1) 1,60
+3 (0,5x3)+(0,9x1,5)-(2x0) 2,85
+4 (0,5x4)+(1,2x2)—-(2x1) 2,40
+5 (0,5x5)+(1,5x2,5)-(2x2) 2,25
+6 (0,5x6)+(1,8x3)—(2x3)—(1,5x0) 2,40
+7 (0,5x7)+(2,1x3,5)-(2x4)-(1,5x1) 1,35
+8 (0,5x8)+1(2,4x4)—(2x5)—(1,5x2) 0,60
+9 (0,5x9)+(2,7x4,5)-(2x6)—(1,5x3) 0,15
+10 (0,5x10)+(3x5)-(2x7)—(1,5x4) 0

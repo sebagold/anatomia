@@ -1,0 +1,93 @@
+Capítulo 1 Algunos datos y conceptos básicos 21
+
+tantes, y no es fácil determinar su importancia relativa.
+Es claro que la forma de las superficies articulares resulta fundamental. Se requiere un grado de incongruencia
+para mantener una cuña de líquido sinovial lubricante
+entre las superficies. Esta cuña se reduce cuando el radio
+de curvatura de la superficie convexa aumenta hacia su
+margen para aproximarse al radio de curvatura de la
+superficie cóncava opuesta. Las superficies entonces se
+vuelven congruentes en la posición terminal, en la que se
+encuentran firmemente comprimidas, y cualquier movimiento ulterior es impedido por su opresión mutua.
+
+La tensión en los ligamentos extracapsulares puede
+ciertamente detener el movimiento, aunque se desconoce si este método de frenado es necesario en circunstancias normales. Al parecer algunos ligamentos presentan
+tensión moderada en todo el arco de movimiento normal, mientras que otros por lo general están laxos y sólo
+se tensan cuando el movimiento intenta ir más allá de los
+límites normales.
+
+En algunas situaciones, el contacto entre estructuras
+extraarticulares puede tener importancia; es claro que el
+olécranon impide la sobreextensión forzada del codo, y la
+aposición de los músculos caudales del muslo y la pierna
+impide la sobreextensión de la rodilla humana. La tensión de los músculos y otras estructuras blandas en la
+vecindad de una articulación puede inicialmente desacelerar y luego detener el movimiento; la incapacidad de
+los músculos de la cara caudal del muslo humano de estirarse más allá de cierto límite (insuficiencia pasiva) impide que muchas personas puedan tocarse los dedos de los
+pies. La contracción de los músculos que se oponen a un
+movimiento dado puede ser el factor más importante; su
+importancia se analiza en la siguiente sección.
+
+Clasificación. Las articulaciones sinoviales pueden
+clasificarse conforme a criterios numéricos y geométricos. El sistema numérico distingue articulaciones simples, con un par de superficies articulares, y articulaciones compuestas, en las que intervienen más de dos superficies opuestas y en las que el movimiento ocurre a más
+de un nivel dentro de una cápsula compartida. La articulación del hombro ilustra la primera variedad, y la articulación del carpo, la segunda.
+
+Existen siete categorías en la versión actual del sistema geométrico. Una, la articulación plana (figura 1-25,
+A), ya se mencionó aquí (pág. 20).
+
+La articulación troclear, también llamada en bisagra
+o gínglimo angular (ginglymus: bisagra, figura 1-25, B)
+tiene una superficie articular en forma de segmento
+cilíndrico y otra excavada para recibirlo. Es posible el
+movimiento pendular sólo en un plano; el impedimento
+de otros movimientos puede ser reforzado por los fuertes ligamentos colaterales (uno a cada lado) y posiblemente por el desarrollo de rebordes y surcos que encajan
+entre sí en las superficies articulares. La articulación del
+codo entre el húmero y los huesos del antebrazo es un
+ejemplo de esto.
+
+La articulación trocoidea o gínglimo lateral (articulatio trochoidea; figura 1-25, C) consiste en un vástago
+ajustado dentro de un anillo. El movimiento ocurre alrededor del eje largo del vástago. En algunas articulaciones
+(p. ej. la articulación radioulnar proximal), el vástago
+rota dentro del anillo fijo; en otras (p. ej. la articulación
+atlantoaxial entre las dos primeras vértebras del cuello),
+el anillo rota alrededor del vástago fijo.
+
+La articulación condilar (figura 1-25, D) está constituida por dos cóndilos en forma de nudillo que encajan en
+las superficies cóncavas correspondientes. Los dos complejos pueden estar muy cerca entre sí, como en la articulación femorotibial, o encontrarse muy alejados y tener cápsulas articulares independientes, como en el caso de las articulaciones temporomandibulares. En cada caso, se considera que la disposición completa constituye una sola articulación condilar. El movimiento es primordialmente uniaxial, alrededor del eje transverso común a los dos cóndilos;
+es posible también algo de rotación y deslizamiento.
+
+La articulación elipsoidea (figura 1-25, E) presenta
+una superficie convexa ovoide que encaja en una concavidad correspondiente. Los movimientos se realizan
+principalmente en dos planos perpendiculares entre sí
+(flexión-extensión; aducción-abducción), pero es posible
+algo de rotación. La articulación radiocarpal del perro
+pertenece a esta variante.
+
+La articulación en silla de montar (articulatio sellaris;
+figura 1-25, F) combina dos superficies, cada una convexa
+al máximo en una dirección y cóncava al máximo en una
+segunda dirección perpendicular a la primera. Son también
+articulaciones biaxiales, que permiten flexión-extensión y
+aducción-abducción, pero con algo de rotación permitida o
+impuesta por la geometría de las superficies. Un ejemplo es
+la articulación interfalángica distal del perro.
+
+La enartrosis o articulación esferoidea (figura 1-25, G)
+consiste en una porción de esfera encajada dentro de una
+cavidad complementaria. Esta articulación multiaxial posee
+la mayor versatilidad de movimiento. La articulación de la
+cadera es el mejor ejemplo; la articulación del hombro
+humano se conforma también estrechamente a este patrón,
+pero el hombro de las especies domésticas restringe en gran
+medida su movimiento a la flexión y la extensión.
+
+Hay que señalar que las articulaciones anatómicas se
+corresponden muy imperfectamente con los modelos teóricos. A veces, la desviación del ideal puede ser lo bastante
+grande para convertir en tema de controversia cuál es el tipo
+que mejor corresponde a una articulación en particular.
+
+MÚSCULOS
+
+La mayoría de los movimientos del cuerpo animal y sus
+partes son originados por contracción muscular. Las
+excepciones son los causados por la gravedad u otras
+fuerzas externas y aquellos (triviales en magnitud aunque no en importancia) producidos a nivel celular por
